@@ -1,4 +1,47 @@
 
+## 2026-11-30 17:30 UTC
+Total claims: 18469 | Removed: 17 | Added: 6 | Skipped (reclaimed): 1
+
+### Removed
+**worrrmz** — 9 claim(s), 1,133 blocks total
+  - (11621,21272) → (11632,21283) center (11626,21277) size 11×11
+  - (11632,21273) → (11643,21284) center (11637,21278) size 11×11
+  - (11613,21286) → (11624,21297) center (11618,21291) size 11×11
+  - (11637,21284) → (11648,21295) center (11642,21289) size 11×11
+  - (11624,21291) → (11635,21302) center (11629,21296) size 11×11
+  - (11649,21287) → (11660,21298) center (11654,21292) size 11×11
+  - (11637,21297) → (11648,21308) center (11642,21302) size 11×11
+  - (11660,21294) → (11671,21305) center (11665,21299) size 11×11
+  - (11644,21264) → (11655,21279) center (11649,21271) size 11×15
+**starrypuppyy** — 2 claim(s), 508 blocks total
+  - (-23755,-19566) → (-23732,-19549) center (-23744,-19558) size 23×17
+  - (-23727,-19553) → (-23714,-19544) center (-23721,-19549) size 13×9
+**_moradan2662** — 2 claim(s), 881 blocks total
+  - (20948,-14743) → (20966,-14729) center (20957,-14736) size 18×14
+  - (20914,-14667) → (20931,-14630) center (20922,-14649) size 17×37
+**gracelynn2016** — 1 claim(s), 840 blocks total
+  - (23083,-13386) → (23125,-13366) center (23104,-13376) size 42×20
+**blackknight1321** — 1 claim(s), 100 blocks total
+  - (-17687,-21026) → (-17677,-21016) center (-17682,-21021) size 10×10
+**Spope5** — 1 claim(s), 169 blocks total
+  - (9112,21932) → (9125,21945) center (9118,21938) size 13×13
+**kingcollin15** — 1 claim(s), 176 blocks total
+  - (-22560,13803) → (-22549,13819) center (-22555,13811) size 11×16
+
+### Added
+**Earthart89** — 1 claim(s), 26,460 blocks total
+  - (-26363,21673) → (-26228,21869) center (-26296,21771) size 135×196
+**IkaKoaru** — 1 claim(s), 294 blocks total
+  - (2861,22965) → (2875,22986) center (2868,22975) size 14×21
+**billieeeboi** — 1 claim(s), 361 blocks total
+  - (-11707,8492) → (-11688,8511) center (-11698,8501) size 19×19
+**Megumin_TheMage** — 1 claim(s), 144 blocks total
+  - (4528,-21539) → (4540,-21527) center (4534,-21533) size 12×12
+**greenshirtbluguy** — 1 claim(s), 5,467 blocks total
+  - (-23360,2049) → (-23289,2126) center (-23325,2087) size 71×77
+**Kensin22** — 1 claim(s), 121 blocks total
+  - (-20967,16752) → (-20956,16763) center (-20962,16757) size 11×11
+
 ## 2026-11-30 04:37 UTC
 Total claims: 18481 | Removed: 8 | Added: 13 | Skipped (reclaimed): 4
 
