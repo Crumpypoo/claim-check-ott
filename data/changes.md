@@ -1,4 +1,43 @@
 
+## 2026-11-30 04:37 UTC
+Total claims: 18481 | Removed: 8 | Added: 13 | Skipped (reclaimed): 4
+
+### Removed
+**Grizbear07** — 4 claim(s), 1,310 blocks total
+  - (1119,22977) → (1139,22999) center (1129,22988) size 20×22
+  - (960,23014) → (972,23031) center (966,23022) size 12×17
+  - (1120,22999) → (1137,23017) center (1128,23008) size 17×18
+  - (1120,23017) → (1138,23037) center (1129,23027) size 18×20
+**M1kareal** — 1 claim(s), 289 blocks total
+  - (-21001,20985) → (-20984,21002) center (-20993,20993) size 17×17
+**Leon1313** — 1 claim(s), 121 blocks total
+  - (-15096,-22771) → (-15085,-22760) center (-15091,-22766) size 11×11
+**_DarkRush_** — 1 claim(s), 1,024 blocks total
+  - (-21540,766) → (-21508,798) center (-21524,782) size 32×32
+**x_xJAYx_x** — 1 claim(s), 693 blocks total
+  - (810,24102) → (843,24123) center (826,24112) size 33×21
+
+### Added
+**Asmvfht** — 6 claim(s), 61,972 blocks total
+  - (-23648,4758) → (-23496,4853) center (-23572,4805) size 152×95
+  - (-29923,24307) → (-29873,24361) center (-29898,24334) size 50×54
+  - (-29894,29023) → (-29799,29055) center (-29847,29039) size 95×32
+  - (-29894,29055) → (-29801,29170) center (-29848,29112) size 93×115
+  - (-29997,21278) → (-29936,21344) center (-29967,21311) size 61×66
+  - (-30000,14540) → (-29893,14793) center (-29947,14666) size 107×253
+**puhpuhpearl** — 3 claim(s), 70,994 blocks total
+  - (-10646,-22887) → (-10499,-22686) center (-10573,-22787) size 147×201
+  - (-10765,-22576) → (-10732,-22545) center (-10749,-22561) size 33×31
+  - (19189,22901) → (19313,23227) center (19251,23064) size 124×326
+**Shu_Mi0** — 1 claim(s), 15,812 blocks total
+  - (15044,-21765) → (15178,-21647) center (15111,-21706) size 134×118
+**Victor36** — 1 claim(s), 182 blocks total
+  - (-595,22653) → (-581,22666) center (-588,22659) size 14×13
+**DustySierraX** — 1 claim(s), 23,985 blocks total
+  - (-22345,-9176) → (-22228,-8971) center (-22287,-9074) size 117×205
+**Falcor71** — 1 claim(s), 2,125 blocks total
+  - (-3433,-21456) → (-3348,-21431) center (-3391,-21444) size 85×25
+
 ## 2026-11-29 23:22 UTC
 Total claims: 18480 | Removed: 10 | Added: 27 | Skipped (reclaimed): 19
 
