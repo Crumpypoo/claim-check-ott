@@ -1,4 +1,57 @@
 
+## 2026-12-01 07:56 UTC
+Total claims: 18464 | Removed: 10 | Added: 20 | Skipped (reclaimed): 15
+
+### Removed
+**FlukeyFaun84** — 4 claim(s), 1,553 blocks total
+  - (5943,-22515) → (5972,-22487) center (5957,-22501) size 29×28
+  - (5991,-22551) → (5996,-22511) center (5993,-22531) size 5×40
+  - (5978,-22533) → (5991,-22507) center (5984,-22520) size 13×26
+  - (5998,-22536) → (6005,-22507) center (6001,-22522) size 7×29
+**FatherHawkey** — 2 claim(s), 225 blocks total
+  - (-22516,14801) → (-22511,14825) center (-22514,14813) size 5×24
+  - (-22501,14805) → (-22496,14826) center (-22499,14815) size 5×21
+**mckeen2013** — 1 claim(s), 130 blocks total
+  - (-22357,11336) → (-22344,11346) center (-22351,11341) size 13×10
+**DerHFK** — 1 claim(s), 729 blocks total
+  - (-95,-21452) → (-68,-21425) center (-82,-21439) size 27×27
+**GrummplaysYT** — 1 claim(s), 315 blocks total
+  - (-7144,21916) → (-7129,21937) center (-7137,21926) size 15×21
+**ExcitedDreamer** — 1 claim(s), 1,110 blocks total
+  - (22883,7118) → (22913,7155) center (22898,7136) size 30×37
+
+### Added
+**Cyro_That_Guy** — 8 claim(s), 7,753 blocks total
+  - (195,2539) → (213,2559) center (204,2549) size 18×20
+  - (566,1657) → (612,1695) center (589,1676) size 46×38
+  - (202,2506) → (252,2539) center (227,2522) size 50×33
+  - (-362,1202) → (-350,1231) center (-356,1216) size 12×29
+  - (-2648,87) → (-2615,118) center (-2632,102) size 33×31
+  - (-2724,125) → (-2700,150) center (-2712,137) size 24×25
+  - (-2637,149) → (-2615,171) center (-2626,160) size 22×22
+  - (-13192,-1586) → (-13157,-1542) center (-13175,-1564) size 35×44
+**ChickenFestive** — 4 claim(s), 382,671 blocks total
+  - (-3966,2075) → (-3927,2187) center (-3947,2131) size 39×112
+  - (-17085,-6544) → (-16443,-5974) center (-16764,-6259) size 642×570
+  - (-652,-803) → (-583,-702) center (-618,-753) size 69×101
+  - (-749,-699) → (-662,-637) center (-706,-668) size 87×62
+**Lilylu22** — 1 claim(s), 369,413 blocks total
+  - (-23031,10784) → (-22558,11565) center (-22795,11174) size 473×781
+**_MotorMouth** — 1 claim(s), 846 blocks total
+  - (23417,8245) → (23464,8263) center (23440,8254) size 47×18
+**EDDY2116** — 1 claim(s), 960 blocks total
+  - (-13891,-21283) → (-13867,-21243) center (-13879,-21263) size 24×40
+**EnzoLegion** — 1 claim(s), 4,970 blocks total
+  - (21310,26) → (21380,97) center (21345,61) size 70×71
+**_itzmichael_1434** — 1 claim(s), 598 blocks total
+  - (15272,3750) → (15285,3796) center (15278,3773) size 13×46
+**YAmIHereAgain** — 1 claim(s), 100 blocks total
+  - (23018,5213) → (23028,5223) center (23023,5218) size 10×10
+**mannnnnman19** — 1 claim(s), 260 blocks total
+  - (-22069,-15424) → (-22017,-15419) center (-22043,-15422) size 52×5
+**starshooter47** — 1 claim(s), 47,520 blocks total
+  - (-2750,12543) → (-2534,12763) center (-2642,12653) size 216×220
+
 ## 2026-11-30 17:30 UTC
 Total claims: 18469 | Removed: 17 | Added: 6 | Skipped (reclaimed): 1
 
