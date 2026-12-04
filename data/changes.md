@@ -1,4 +1,37 @@
 
+## 2026-12-04 19:56 UTC
+Total claims: 18430 | Removed: 8 | Added: 7 | Skipped (reclaimed): 1
+
+### Removed
+**_StumpylY** — 2 claim(s), 1,525 blocks total
+  - (-10303,20802) → (-10278,20839) center (-10291,20820) size 25×37
+  - (-10278,20809) → (-10258,20839) center (-10268,20824) size 20×30
+**_OllieLightning** — 2 claim(s), 444 blocks total
+  - (-23377,4163) → (-23371,4183) center (-23374,4173) size 6×20
+  - (-23389,4160) → (-23377,4187) center (-23383,4173) size 12×27
+**CheetahLeopard** — 1 claim(s), 132 blocks total
+  - (1805,23429) → (1816,23441) center (1810,23435) size 11×12
+**dukejansen** — 1 claim(s), 121 blocks total
+  - (-13921,-21580) → (-13910,-21569) center (-13916,-21575) size 11×11
+**_FOXPLAYz4444** — 1 claim(s), 696 blocks total
+  - (22742,-11267) → (22771,-11243) center (22756,-11255) size 29×24
+**_Vipervrr** — 1 claim(s), 121 blocks total
+  - (13916,-23065) → (13927,-23054) center (13921,-23060) size 11×11
+
+### Added
+**Schalla_Balla** — 3 claim(s), 4,218 blocks total
+  - (-26113,9833) → (-26058,9897) center (-26086,9865) size 55×64
+  - (-26077,9897) → (-26052,9917) center (-26065,9907) size 25×20
+  - (-26086,9820) → (-26053,9826) center (-26070,9823) size 33×6
+**denix42** — 1 claim(s), 3,078 blocks total
+  - (1709,-22007) → (1763,-21950) center (1736,-21979) size 54×57
+**EstateWinery** — 1 claim(s), 23,504 blocks total
+  - (-21336,14774) → (-21128,14887) center (-21232,14830) size 208×113
+**0_0grewen** — 1 claim(s), 1,995 blocks total
+  - (-5886,532) → (-5829,567) center (-5858,549) size 57×35
+**Owlhypnosis** — 1 claim(s), 888 blocks total
+  - (22998,-6918) → (23022,-6881) center (23010,-6900) size 24×37
+
 ## 2026-12-04 09:19 UTC
 Total claims: 18432 | Removed: 16 | Added: 20 | Skipped (reclaimed): 6
 
