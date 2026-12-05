@@ -75376,7 +75376,7 @@
     },
     {
       "owner": "OnlySeals",
-      "trusted": "C3PO_Player",
+      "trusted": "C3PO_Player, Sixten__",
       "x1": 2642,
       "z1": 24563,
       "x2": 3310,
@@ -108759,6 +108759,19 @@
       "area": 230400
     },
     {
+      "owner": "Supercrafter_200",
+      "trusted": "",
+      "x1": -20689,
+      "z1": 1536,
+      "x2": -20678,
+      "z2": 1552,
+      "cx": -20684,
+      "cz": 1544,
+      "width": 11,
+      "height": 16,
+      "area": 176
+    },
+    {
       "owner": "lunchylunchablez",
       "trusted": "",
       "x1": -12512,
@@ -108772,6 +108785,45 @@
       "area": 110
     },
     {
+      "owner": "Schalla_Balla",
+      "trusted": "",
+      "x1": -26105,
+      "z1": 9764,
+      "x2": -26079,
+      "z2": 9817,
+      "cx": -26092,
+      "cz": 9790,
+      "width": 26,
+      "height": 53,
+      "area": 1378
+    },
+    {
+      "owner": "starshooter47",
+      "trusted": "",
+      "x1": 18217,
+      "z1": 21592,
+      "x2": 18261,
+      "z2": 21640,
+      "cx": 18239,
+      "cz": 21616,
+      "width": 44,
+      "height": 48,
+      "area": 2112
+    },
+    {
+      "owner": "Hacker100lv",
+      "trusted": "",
+      "x1": -27539,
+      "z1": 6649,
+      "x2": -27436,
+      "z2": 6742,
+      "cx": -27488,
+      "cz": 6695,
+      "width": 103,
+      "height": 93,
+      "area": 9579
+    },
+    {
       "owner": "_Khianzz7217",
       "trusted": "",
       "x1": -3559,
@@ -108783,6 +108835,19 @@
       "width": 49,
       "height": 64,
       "area": 3136
+    },
+    {
+      "owner": "MineOreCrafter",
+      "trusted": "",
+      "x1": 21149,
+      "z1": -13640,
+      "x2": 21167,
+      "z2": -13620,
+      "cx": 21158,
+      "cz": -13630,
+      "width": 18,
+      "height": 20,
+      "area": 360
     },
     {
       "owner": "FishFinderFred",
@@ -108861,6 +108926,19 @@
       "width": 21,
       "height": 21,
       "area": 441
+    },
+    {
+      "owner": "DangerPaws",
+      "trusted": "",
+      "x1": -15534,
+      "z1": -23041,
+      "x2": -15449,
+      "z2": -22972,
+      "cx": -15492,
+      "cz": -23007,
+      "width": 85,
+      "height": 69,
+      "area": 5865
     },
     {
       "owner": "KrossX1",
@@ -142507,19 +142585,6 @@
       "area": 121
     },
     {
-      "owner": "KxshhEu",
-      "trusted": "",
-      "x1": -20825,
-      "z1": -3521,
-      "x2": -20815,
-      "z2": -3503,
-      "cx": -20820,
-      "cz": -3512,
-      "width": 10,
-      "height": 18,
-      "area": 180
-    },
-    {
       "owner": "_ZackXD4202551",
       "trusted": "",
       "x1": 11539,
@@ -142557,19 +142622,6 @@
       "width": 57,
       "height": 29,
       "area": 1653
-    },
-    {
-      "owner": "KxshhEu",
-      "trusted": "",
-      "x1": -20702,
-      "z1": -19173,
-      "x2": -20679,
-      "z2": -19153,
-      "cx": -20691,
-      "cz": -19163,
-      "width": 23,
-      "height": 20,
-      "area": 460
     },
     {
       "owner": "brianpizzaman1",
@@ -224409,15 +224461,15 @@
     {
       "owner": "RoskaRottaa",
       "trusted": "",
-      "x1": 13100,
-      "z1": 21813,
-      "x2": 13304,
-      "z2": 21977,
-      "cx": 13202,
-      "cz": 21895,
-      "width": 204,
-      "height": 164,
-      "area": 33456
+      "x1": 13050,
+      "z1": 21771,
+      "x2": 13382,
+      "z2": 22027,
+      "cx": 13216,
+      "cz": 21899,
+      "width": 332,
+      "height": 256,
+      "area": 84992
     },
     {
       "owner": "XpzoneEmily",
@@ -226370,19 +226422,6 @@
       "area": 12960
     },
     {
-      "owner": "EpicSpaz1984",
-      "trusted": "",
-      "x1": 1044,
-      "z1": 23016,
-      "x2": 1078,
-      "z2": 23050,
-      "cx": 1061,
-      "cz": 23033,
-      "width": 34,
-      "height": 34,
-      "area": 1156
-    },
-    {
       "owner": "qQcky",
       "trusted": "",
       "x1": -20700,
@@ -226394,19 +226433,6 @@
       "width": 16,
       "height": 11,
       "area": 176
-    },
-    {
-      "owner": "DENTYMEBAFK",
-      "trusted": "",
-      "x1": -5230,
-      "z1": 22230,
-      "x2": -5219,
-      "z2": 22241,
-      "cx": -5225,
-      "cz": 22235,
-      "width": 11,
-      "height": 11,
-      "area": 121
     },
     {
       "owner": "ALEKZBOMB",
@@ -239643,5 +239669,5 @@
       "area": 1482
     }
   ],
-  "time": "2026-12-05 14:45 UTC"
+  "time": "2026-12-05 23:29 UTC"
 }

@@ -1,4 +1,32 @@
 
+## 2026-12-05 23:29 UTC
+Total claims: 18436 | Removed: 4 | Added: 7 | Skipped (reclaimed): 1
+
+### Removed
+**KxshhEu** — 2 claim(s), 640 blocks total
+  - (-20825,-3521) → (-20815,-3503) center (-20820,-3512) size 10×18
+  - (-20702,-19173) → (-20679,-19153) center (-20691,-19163) size 23×20
+**EpicSpaz1984** — 1 claim(s), 1,156 blocks total
+  - (1044,23016) → (1078,23050) center (1061,23033) size 34×34
+**DENTYMEBAFK** — 1 claim(s), 121 blocks total
+  - (-5230,22230) → (-5219,22241) center (-5225,22235) size 11×11
+
+### Added
+**Supercrafter_200** — 1 claim(s), 176 blocks total
+  - (-20689,1536) → (-20678,1552) center (-20684,1544) size 11×16
+**Schalla_Balla** — 1 claim(s), 1,378 blocks total
+  - (-26105,9764) → (-26079,9817) center (-26092,9790) size 26×53
+**starshooter47** — 1 claim(s), 2,112 blocks total
+  - (18217,21592) → (18261,21640) center (18239,21616) size 44×48
+**Hacker100lv** — 1 claim(s), 9,579 blocks total
+  - (-27539,6649) → (-27436,6742) center (-27488,6695) size 103×93
+**MineOreCrafter** — 1 claim(s), 360 blocks total
+  - (21149,-13640) → (21167,-13620) center (21158,-13630) size 18×20
+**DangerPaws** — 1 claim(s), 5,865 blocks total
+  - (-15534,-23041) → (-15449,-22972) center (-15492,-23007) size 85×69
+**RoskaRottaa** — 1 claim(s), 84,992 blocks total
+  - (13050,21771) → (13382,22027) center (13216,21899) size 332×256
+
 ## 2026-12-05 14:45 UTC
 Total claims: 18434 | Removed: 8 | Added: 6 | Skipped (reclaimed): 1
 
