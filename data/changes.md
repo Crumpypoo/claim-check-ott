@@ -1,4 +1,46 @@
 
+## 2026-12-05 04:48 UTC
+Total claims: 18437 | Removed: 1 | Added: 21 | Skipped (reclaimed): 13
+
+### Removed
+**HorHog** — 1 claim(s), 82,694 blocks total
+  - (23118,5513) → (23357,5859) center (23237,5686) size 239×346
+
+### Added
+**St4rrDream2** — 8 claim(s), 69,178 blocks total
+  - (-21236,5277) → (-21112,5322) center (-21174,5299) size 124×45
+  - (-21311,5063) → (-21267,5119) center (-21289,5091) size 44×56
+  - (-21256,4974) → (-21118,5169) center (-21187,5071) size 138×195
+  - (-21236,5169) → (-21114,5277) center (-21175,5223) size 122×108
+  - (23243,18062) → (23261,18113) center (23252,18087) size 18×51
+  - (-22097,4762) → (-22088,4777) center (-22093,4769) size 9×15
+  - (23138,18064) → (23243,18113) center (23190,18088) size 105×49
+  - (23264,18039) → (23374,18174) center (23319,18106) size 110×135
+**ExpertPython124** — 2 claim(s), 237,728 blocks total
+  - (11108,3709) → (11393,4461) center (11250,4085) size 285×752
+  - (-16443,-3253) → (-16310,-3077) center (-16377,-3165) size 133×176
+**BLTRover** — 2 claim(s), 61,152 blocks total
+  - (29302,-2779) → (29438,-2593) center (29370,-2686) size 136×186
+  - (29439,-2733) → (29688,-2589) center (29563,-2661) size 249×144
+**CharmanderRose** — 1 claim(s), 65,378 blocks total
+  - (-25150,19192) → (-24956,19529) center (-25053,19360) size 194×337
+**SA1ROX666** — 1 claim(s), 238 blocks total
+  - (20567,1279) → (20601,1286) center (20584,1282) size 34×7
+**BLSElizabeth** — 1 claim(s), 10,320 blocks total
+  - (21910,-10378) → (22039,-10298) center (21974,-10338) size 129×80
+**jambles_furry792** — 1 claim(s), 108 blocks total
+  - (8156,-21446) → (8165,-21434) center (8160,-21440) size 9×12
+**Ibriss** — 1 claim(s), 110 blocks total
+  - (-1596,-22499) → (-1586,-22488) center (-1591,-22494) size 10×11
+**Hacker100lv** — 1 claim(s), 256 blocks total
+  - (21360,4654) → (21368,4686) center (21364,4670) size 8×32
+**HeritageHaze** — 1 claim(s), 936 blocks total
+  - (21022,8045) → (21100,8057) center (21061,8051) size 78×12
+**Avabutterfliesss** — 1 claim(s), 1,248 blocks total
+  - (6618,-22917) → (6650,-22878) center (6634,-22898) size 32×39
+**PickSix401** — 1 claim(s), 1,296 blocks total
+  - (12807,-9021) → (12834,-8973) center (12820,-8997) size 27×48
+
 ## 2026-12-04 19:56 UTC
 Total claims: 18430 | Removed: 8 | Added: 7 | Skipped (reclaimed): 1
 
