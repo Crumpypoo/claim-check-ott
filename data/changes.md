@@ -1,4 +1,36 @@
 
+## 2026-12-05 14:45 UTC
+Total claims: 18434 | Removed: 8 | Added: 6 | Skipped (reclaimed): 1
+
+### Removed
+**_ComicalSubset32** — 2 claim(s), 973 blocks total
+  - (-2141,-20977) → (-2120,-20942) center (-2131,-20960) size 21×35
+  - (-2120,-20941) → (-2103,-20927) center (-2112,-20934) size 17×14
+**_Solascrylla** — 1 claim(s), 121 blocks total
+  - (9344,22857) → (9355,22868) center (9349,22862) size 11×11
+**Bam2023** — 1 claim(s), 100 blocks total
+  - (-6877,23046) → (-6872,23066) center (-6875,23056) size 5×20
+**vorg_vii** — 1 claim(s), 121 blocks total
+  - (-5244,-20718) → (-5233,-20707) center (-5239,-20713) size 11×11
+**Nuostolis** — 1 claim(s), 3,256 blocks total
+  - (14206,-18931) → (14243,-18843) center (14224,-18887) size 37×88
+**_Fattxcool** — 1 claim(s), 240 blocks total
+  - (21292,-6278) → (21308,-6263) center (21300,-6271) size 16×15
+**_itsrealmadly** — 1 claim(s), 500 blocks total
+  - (-21639,21674) → (-21619,21699) center (-21629,21686) size 20×25
+
+### Added
+**_Jazzygamer78** — 3 claim(s), 9,127 blocks total
+  - (-18747,-22497) → (-18721,-22490) center (-18734,-22494) size 26×7
+  - (2525,-22688) → (2615,-22654) center (2570,-22671) size 90×34
+  - (-18706,-22762) → (-18651,-22655) center (-18679,-22709) size 55×107
+**Schalla_Balla** — 1 claim(s), 945 blocks total
+  - (-26140,9799) → (-26113,9834) center (-26127,9816) size 27×35
+**ROSEY_ARTIST** — 1 claim(s), 285 blocks total
+  - (-21227,5964) → (-21208,5979) center (-21218,5971) size 19×15
+**foxytilly** — 1 claim(s), 100,224 blocks total
+  - (24635,12864) → (24896,13248) center (24765,13056) size 261×384
+
 ## 2026-12-05 04:48 UTC
 Total claims: 18437 | Removed: 1 | Added: 21 | Skipped (reclaimed): 13
 
