@@ -1,4 +1,48 @@
 
+## 2026-12-06 14:44 UTC
+Total claims: 18441 | Removed: 7 | Added: 15 | Skipped (reclaimed): 1
+
+### Removed
+**_RedZigster** — 3 claim(s), 446 blocks total
+  - (22918,20741) → (22943,20746) center (22930,20743) size 25×5
+  - (22956,20644) → (22964,20666) center (22960,20655) size 8×22
+  - (22941,20663) → (22946,20692) center (22943,20677) size 5×29
+**SSTorment** — 1 claim(s), 960 blocks total
+  - (22392,17734) → (22422,17766) center (22407,17750) size 30×32
+**_A4MY** — 1 claim(s), 440 blocks total
+  - (12186,20635) → (12206,20657) center (12196,20646) size 20×22
+**ManyoshackYT** — 1 claim(s), 650 blocks total
+  - (-22996,-7674) → (-22970,-7649) center (-22983,-7662) size 26×25
+**echtiesus** — 1 claim(s), 153 blocks total
+  - (-21825,2295) → (-21816,2312) center (-21821,2303) size 9×17
+
+### Added
+**JPTendo** — 3 claim(s), 1,027 blocks total
+  - (23328,5490) → (23360,5512) center (23344,5501) size 32×22
+  - (23008,5365) → (23031,5370) center (23019,5367) size 23×5
+  - (23044,5344) → (23057,5360) center (23050,5352) size 13×16
+**_GREATMAGNETO705** — 2 claim(s), 689 blocks total
+  - (-22319,-10574) → (-22295,-10554) center (-22307,-10564) size 24×20
+  - (-22284,-10542) → (-22273,-10523) center (-22279,-10533) size 11×19
+**friendly_0rk3001** — 2 claim(s), 428 blocks total
+  - (-22211,-22578) → (-22183,-22567) center (-22197,-22573) size 28×11
+  - (-22201,-22590) → (-22191,-22578) center (-22196,-22584) size 10×12
+**fireheart123456** — 2 claim(s), 3,121 blocks total
+  - (-20673,11653) → (-20666,11668) center (-20670,11660) size 7×15
+  - (-20731,11652) → (-20673,11704) center (-20702,11678) size 58×52
+**Yellowcashier** — 1 claim(s), 368 blocks total
+  - (21657,-12083) → (21703,-12075) center (21680,-12079) size 46×8
+**Schalla_Balla** — 1 claim(s), 518 blocks total
+  - (-26079,9780) → (-26065,9817) center (-26072,9798) size 14×37
+**Sixten__** — 1 claim(s), 25,986 blocks total
+  - (21605,11822) → (21788,11964) center (21696,11893) size 183×142
+**Afn00** — 1 claim(s), 2,280 blocks total
+  - (-3661,-23590) → (-3604,-23550) center (-3633,-23570) size 57×40
+**snotjutsu** — 1 claim(s), 7,373 blocks total
+  - (-20556,-619) → (-20455,-546) center (-20506,-583) size 101×73
+**NikkoPlayz** — 1 claim(s), 71,446 blocks total
+  - (-8180,21084) → (-7923,21362) center (-8052,21223) size 257×278
+
 ## 2026-12-06 04:23 UTC
 Total claims: 18434 | Removed: 2 | Added: 0 | Skipped (reclaimed): 0
 
