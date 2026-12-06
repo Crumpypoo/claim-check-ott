@@ -1,4 +1,13 @@
 
+## 2026-12-06 04:23 UTC
+Total claims: 18434 | Removed: 2 | Added: 0 | Skipped (reclaimed): 0
+
+### Removed
+**peachycobbler** — 1 claim(s), 121 blocks total
+  - (20135,14702) → (20146,14713) center (20140,14707) size 11×11
+**LotusArt_2808** — 1 claim(s), 1,160 blocks total
+  - (-7696,21104) → (-7667,21144) center (-7682,21124) size 29×40
+
 ## 2026-12-05 23:29 UTC
 Total claims: 18436 | Removed: 4 | Added: 7 | Skipped (reclaimed): 1
 
