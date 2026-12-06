@@ -1,4 +1,50 @@
 
+## 2026-12-06 23:39 UTC
+Total claims: 18431 | Removed: 16 | Added: 7 | Skipped (reclaimed): 1
+
+### Removed
+**Kaullah** — 6 claim(s), 85,926 blocks total
+  - (9346,-3847) → (9376,-3805) center (9361,-3826) size 30×42
+  - (9376,-3786) → (9393,-3771) center (9384,-3779) size 17×15
+  - (-15000,-3772) → (-14984,-3755) center (-14992,-3764) size 16×17
+  - (-22133,-23444) → (-22122,-23433) center (-22128,-23439) size 11×11
+  - (4885,17946) → (5176,18234) center (5030,18090) size 291×288
+  - (-3297,1960) → (-3283,1975) center (-3290,1967) size 14×15
+**_Aapo4320** — 2 claim(s), 696 blocks total
+  - (22750,-11526) → (22766,-11494) center (22758,-11510) size 16×32
+  - (22767,-11532) → (22790,-11524) center (22778,-11528) size 23×8
+**6sLastStand** — 1 claim(s), 8,181 blocks total
+  - (-4038,21793) → (-3957,21894) center (-3998,21843) size 81×101
+**Vaeloria_** — 1 claim(s), 728 blocks total
+  - (-20718,-3858) → (-20690,-3832) center (-20704,-3845) size 28×26
+**Malthe29** — 1 claim(s), 644 blocks total
+  - (-760,1424) → (-732,1447) center (-746,1435) size 28×23
+**_Lbbj4087** — 1 claim(s), 720 blocks total
+  - (20912,-14451) → (20942,-14427) center (20927,-14439) size 30×24
+**Parzevalism** — 1 claim(s), 726 blocks total
+  - (-14376,19858) → (-14354,19891) center (-14365,19874) size 22×33
+**Hellgolas** — 1 claim(s), 736 blocks total
+  - (-22476,-23468) → (-22444,-23445) center (-22460,-23457) size 32×23
+**_thepheonix0697** — 1 claim(s), 112 blocks total
+  - (19785,20437) → (19801,20444) center (19793,20440) size 16×7
+**_ninecraft2013** — 1 claim(s), 621 blocks total
+  - (-2872,-22977) → (-2845,-22954) center (-2859,-22966) size 27×23
+
+### Added
+**Vaeloria_** — 2 claim(s), 388 blocks total
+  - (-20718,-3818) → (-20713,-3790) center (-20716,-3804) size 5×28
+  - (-20710,-3821) → (-20702,-3790) center (-20706,-3806) size 8×31
+**vladimirzoro17** — 1 claim(s), 165 blocks total
+  - (22335,-10834) → (22350,-10823) center (22342,-10829) size 15×11
+**denix42** — 1 claim(s), 4,256 blocks total
+  - (1687,-22007) → (1763,-21951) center (1725,-21979) size 76×56
+**friendly_0rk3001** — 1 claim(s), 110 blocks total
+  - (-22211,-22589) → (-22201,-22578) center (-22206,-22584) size 10×11
+**Abirmishak1000** — 1 claim(s), 970 blocks total
+  - (-22858,245) → (-22848,342) center (-22853,293) size 10×97
+**iSnowx_** — 1 claim(s), 121 blocks total
+  - (-5513,-22454) → (-5502,-22443) center (-5508,-22449) size 11×11
+
 ## 2026-12-06 14:44 UTC
 Total claims: 18441 | Removed: 7 | Added: 15 | Skipped (reclaimed): 1
 
