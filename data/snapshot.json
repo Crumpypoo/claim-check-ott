@@ -98515,6 +98515,19 @@
       "area": 2340
     },
     {
+      "owner": "HeritageHaze",
+      "trusted": "",
+      "x1": 21085,
+      "z1": 7883,
+      "x2": 21096,
+      "z2": 7894,
+      "cx": 21090,
+      "cz": 7888,
+      "width": 11,
+      "height": 11,
+      "area": 121
+    },
+    {
       "owner": "Chopper",
       "trusted": "",
       "x1": -25001,
@@ -98526,6 +98539,19 @@
       "width": 3391,
       "height": 1138,
       "area": 3858958
+    },
+    {
+      "owner": "________qe",
+      "trusted": "",
+      "x1": -16908,
+      "z1": 4771,
+      "x2": -16898,
+      "z2": 4810,
+      "cx": -16903,
+      "cz": 4790,
+      "width": 10,
+      "height": 39,
+      "area": 390
     },
     {
       "owner": "PointyPoint",
@@ -105442,6 +105468,19 @@
       "width": 26,
       "height": 19,
       "area": 494
+    },
+    {
+      "owner": "________qe",
+      "trusted": "",
+      "x1": -16898,
+      "z1": 4814,
+      "x2": -16883,
+      "z2": 4829,
+      "cx": -16891,
+      "cz": 4821,
+      "width": 15,
+      "height": 15,
+      "area": 225
     },
     {
       "owner": "VonVonaBon",
@@ -132056,7 +132095,7 @@
     },
     {
       "owner": "Maeve_Vandiir",
-      "trusted": "Sea_Lyng_, 6cityboy9, CharmanderRose",
+      "trusted": "Sea_Lyng_, hrtbrk666, CharmanderRose",
       "x1": -22661,
       "z1": 23944,
       "x2": -21840,
@@ -139532,15 +139571,15 @@
     {
       "owner": "BushH8R8",
       "trusted": "",
-      "x1": 16860,
-      "z1": 21950,
+      "x1": 16774,
+      "z1": 21840,
       "x2": 17115,
-      "z2": 22387,
-      "cx": 16987,
-      "cz": 22168,
-      "width": 255,
-      "height": 437,
-      "area": 111435
+      "z2": 22423,
+      "cx": 16944,
+      "cz": 22131,
+      "width": 341,
+      "height": 583,
+      "area": 198803
     },
     {
       "owner": "ChineseRiceFarm",
@@ -159743,32 +159782,6 @@
       "width": 57,
       "height": 57,
       "area": 3249
-    },
-    {
-      "owner": "DOLGO1",
-      "trusted": "",
-      "x1": 22481,
-      "z1": -6397,
-      "x2": 22487,
-      "z2": -6379,
-      "cx": 22484,
-      "cz": -6388,
-      "width": 6,
-      "height": 18,
-      "area": 108
-    },
-    {
-      "owner": "DOLGO1",
-      "trusted": "",
-      "x1": 22451,
-      "z1": -6387,
-      "x2": 22466,
-      "z2": -6370,
-      "cx": 22458,
-      "cz": -6379,
-      "width": 15,
-      "height": 17,
-      "area": 255
     },
     {
       "owner": "ReportedWharf56",
@@ -239604,5 +239617,5 @@
       "area": 1482
     }
   ],
-  "time": "2026-12-06 23:39 UTC"
+  "time": "2026-12-07 04:45 UTC"
 }

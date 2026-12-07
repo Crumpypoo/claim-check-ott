@@ -1,4 +1,21 @@
 
+## 2026-12-07 04:45 UTC
+Total claims: 18432 | Removed: 2 | Added: 4 | Skipped (reclaimed): 1
+
+### Removed
+**DOLGO1** — 2 claim(s), 363 blocks total
+  - (22481,-6397) → (22487,-6379) center (22484,-6388) size 6×18
+  - (22451,-6387) → (22466,-6370) center (22458,-6379) size 15×17
+
+### Added
+**________qe** — 2 claim(s), 615 blocks total
+  - (-16908,4771) → (-16898,4810) center (-16903,4790) size 10×39
+  - (-16898,4814) → (-16883,4829) center (-16891,4821) size 15×15
+**HeritageHaze** — 1 claim(s), 121 blocks total
+  - (21085,7883) → (21096,7894) center (21090,7888) size 11×11
+**BushH8R8** — 1 claim(s), 198,803 blocks total
+  - (16774,21840) → (17115,22423) center (16944,22131) size 341×583
+
 ## 2026-12-06 23:39 UTC
 Total claims: 18431 | Removed: 16 | Added: 7 | Skipped (reclaimed): 1
 
