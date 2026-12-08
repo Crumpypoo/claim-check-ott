@@ -85255,7 +85255,7 @@
       "area": 4264
     },
     {
-      "owner": "StarsnTheSky",
+      "owner": "SkyTheMainGenie",
       "trusted": "",
       "x1": -4619,
       "z1": -1091,
@@ -97891,6 +97891,19 @@
       "area": 108
     },
     {
+      "owner": "Turnt_Trent",
+      "trusted": "",
+      "x1": 20999,
+      "z1": 7992,
+      "x2": 21010,
+      "z2": 8003,
+      "cx": 21004,
+      "cz": 7997,
+      "width": 11,
+      "height": 11,
+      "area": 121
+    },
+    {
       "owner": "cactusbob856",
       "trusted": "",
       "x1": 18218,
@@ -97915,6 +97928,19 @@
       "width": 7,
       "height": 15,
       "area": 105
+    },
+    {
+      "owner": "DAckee",
+      "trusted": "",
+      "x1": 22471,
+      "z1": -6278,
+      "x2": 22505,
+      "z2": -6249,
+      "cx": 22488,
+      "cz": -6264,
+      "width": 34,
+      "height": 29,
+      "area": 986
     },
     {
       "owner": "LightningLegendB",
@@ -97943,6 +97969,19 @@
       "area": 5251
     },
     {
+      "owner": "Kaiiroxen",
+      "trusted": "",
+      "x1": 10165,
+      "z1": 20961,
+      "x2": 10188,
+      "z2": 20981,
+      "cx": 10176,
+      "cz": 20971,
+      "width": 23,
+      "height": 20,
+      "area": 460
+    },
+    {
       "owner": "BullFr0gg",
       "trusted": "",
       "x1": -21738,
@@ -97967,6 +98006,19 @@
       "width": 157,
       "height": 198,
       "area": 31086
+    },
+    {
+      "owner": "Emzo_1",
+      "trusted": "",
+      "x1": 12191,
+      "z1": 21909,
+      "x2": 12208,
+      "z2": 21920,
+      "cx": 12199,
+      "cz": 21914,
+      "width": 17,
+      "height": 11,
+      "area": 187
     },
     {
       "owner": "PeterLP4545",
@@ -98006,6 +98058,19 @@
       "width": 22,
       "height": 22,
       "area": 484
+    },
+    {
+      "owner": "DangerPaws",
+      "trusted": "",
+      "x1": -10643,
+      "z1": -22267,
+      "x2": -10560,
+      "z2": -22194,
+      "cx": -10602,
+      "cz": -22231,
+      "width": 83,
+      "height": 73,
+      "area": 6059
     },
     {
       "owner": "ItsSimplyJoe",
@@ -98084,6 +98149,19 @@
       "width": 55,
       "height": 48,
       "area": 2640
+    },
+    {
+      "owner": "Emzo_1",
+      "trusted": "",
+      "x1": 12191,
+      "z1": 21899,
+      "x2": 12207,
+      "z2": 21909,
+      "cx": 12199,
+      "cz": 21904,
+      "width": 16,
+      "height": 10,
+      "area": 160
     },
     {
       "owner": "777Mango777",
@@ -98188,6 +98266,45 @@
       "width": 52,
       "height": 36,
       "area": 1872
+    },
+    {
+      "owner": "beamns",
+      "trusted": "",
+      "x1": 21814,
+      "z1": 538,
+      "x2": 21860,
+      "z2": 591,
+      "cx": 21837,
+      "cz": 564,
+      "width": 46,
+      "height": 53,
+      "area": 2438
+    },
+    {
+      "owner": "Turnt_Trent",
+      "trusted": "",
+      "x1": 21074,
+      "z1": 8059,
+      "x2": 21085,
+      "z2": 8070,
+      "cx": 21079,
+      "cz": 8064,
+      "width": 11,
+      "height": 11,
+      "area": 121
+    },
+    {
+      "owner": "Olomar20000",
+      "trusted": "",
+      "x1": -14764,
+      "z1": 23401,
+      "x2": -14725,
+      "z2": 23444,
+      "cx": -14745,
+      "cz": 23422,
+      "width": 39,
+      "height": 43,
+      "area": 1677
     },
     {
       "owner": "FollyStar",
@@ -98530,15 +98647,15 @@
     {
       "owner": "coffnie",
       "trusted": "",
-      "x1": -2692,
-      "z1": -21126,
-      "x2": -2681,
-      "z2": -21110,
-      "cx": -2687,
-      "cz": -21118,
-      "width": 11,
-      "height": 16,
-      "area": 176
+      "x1": -2704,
+      "z1": -21140,
+      "x2": -2672,
+      "z2": -21094,
+      "cx": -2688,
+      "cz": -21117,
+      "width": 32,
+      "height": 46,
+      "area": 1472
     },
     {
       "owner": "MrElizabeth200",
@@ -112100,7 +112217,7 @@
       "area": 163261
     },
     {
-      "owner": "lanaxzz",
+      "owner": "N0T_L30N",
       "trusted": "",
       "x1": 15368,
       "z1": 2384,
@@ -122089,12 +122206,12 @@
       "x1": -10922,
       "z1": -22398,
       "x2": -10643,
-      "z2": -22204,
+      "z2": -22194,
       "cx": -10783,
-      "cz": -22301,
+      "cz": -22296,
       "width": 279,
-      "height": 194,
-      "area": 54126
+      "height": 204,
+      "area": 56916
     },
     {
       "owner": "MikaelaKi",
@@ -123538,19 +123655,6 @@
       "width": 19,
       "height": 16,
       "area": 304
-    },
-    {
-      "owner": "DangerPaws",
-      "trusted": "",
-      "x1": -10902,
-      "z1": -22204,
-      "x2": -10848,
-      "z2": -22190,
-      "cx": -10875,
-      "cz": -22197,
-      "width": 54,
-      "height": 14,
-      "area": 756
     },
     {
       "owner": "DangerPaws",
@@ -127963,14 +128067,14 @@
       "owner": "Earthart89",
       "trusted": "",
       "x1": -6734,
-      "z1": -20861,
+      "z1": -20911,
       "x2": -6186,
       "z2": -20348,
       "cx": -6460,
-      "cz": -20605,
+      "cz": -20630,
       "width": 548,
-      "height": 513,
-      "area": 281124
+      "height": 563,
+      "area": 308524
     },
     {
       "owner": "mahiristnoice72",
@@ -136839,7 +136943,7 @@
       "area": 810
     },
     {
-      "owner": "StarsnTheSky",
+      "owner": "SkyTheMainGenie",
       "trusted": "",
       "x1": -21736,
       "z1": 18025,
@@ -154194,7 +154298,7 @@
       "area": 3364
     },
     {
-      "owner": "StarsnTheSky",
+      "owner": "SkyTheMainGenie",
       "trusted": "",
       "x1": -16319,
       "z1": 21679,
@@ -159873,19 +159977,6 @@
       "width": 6,
       "height": 28,
       "area": 168
-    },
-    {
-      "owner": "DarthVader09838",
-      "trusted": "",
-      "x1": 22200,
-      "z1": 2991,
-      "x2": 22217,
-      "z2": 3005,
-      "cx": 22208,
-      "cz": 2998,
-      "width": 17,
-      "height": 14,
-      "area": 238
     },
     {
       "owner": "foxytilly",
@@ -186580,14 +186671,14 @@
       "owner": "DangerPaws",
       "trusted": "",
       "x1": -10755,
-      "z1": -22204,
+      "z1": -22194,
       "x2": -10652,
       "z2": -22033,
       "cx": -10704,
-      "cz": -22119,
+      "cz": -22114,
       "width": 103,
-      "height": 171,
-      "area": 17613
+      "height": 161,
+      "area": 16583
     },
     {
       "owner": "RAGTAG123",
@@ -190100,7 +190191,7 @@
       "area": 700
     },
     {
-      "owner": "lanaxzz",
+      "owner": "N0T_L30N",
       "trusted": "Darkotter3581",
       "x1": -21545,
       "z1": 3205,
@@ -218960,7 +219051,7 @@
       "area": 140014
     },
     {
-      "owner": "lanaxzz",
+      "owner": "N0T_L30N",
       "trusted": "",
       "x1": -8837,
       "z1": -19011,
@@ -218986,7 +219077,7 @@
       "area": 5084
     },
     {
-      "owner": "StarsnTheSky",
+      "owner": "SkyTheMainGenie",
       "trusted": "",
       "x1": -3937,
       "z1": 7470,
@@ -219335,19 +219426,6 @@
       "width": 21,
       "height": 21,
       "area": 441
-    },
-    {
-      "owner": "_Stakingamer505",
-      "trusted": "",
-      "x1": -20898,
-      "z1": 12399,
-      "x2": -20889,
-      "z2": 12414,
-      "cx": -20894,
-      "cz": 12406,
-      "width": 9,
-      "height": 15,
-      "area": 135
     },
     {
       "owner": "G4me0ver1",
@@ -224524,7 +224602,7 @@
       "area": 390
     },
     {
-      "owner": "lanaxzz",
+      "owner": "N0T_L30N",
       "trusted": "",
       "x1": 18512,
       "z1": 22431,
@@ -224537,7 +224615,7 @@
       "area": 1296
     },
     {
-      "owner": "lanaxzz",
+      "owner": "N0T_L30N",
       "trusted": "",
       "x1": 18528,
       "z1": 22431,
@@ -225525,19 +225603,6 @@
       "area": 27456
     },
     {
-      "owner": "DarthVader09838",
-      "trusted": "",
-      "x1": 22963,
-      "z1": 8751,
-      "x2": 22974,
-      "z2": 8762,
-      "cx": 22968,
-      "cz": 8756,
-      "width": 11,
-      "height": 11,
-      "area": 121
-    },
-    {
       "owner": "tanneriszzz",
       "trusted": "",
       "x1": -15776,
@@ -226227,7 +226292,7 @@
       "area": 2000
     },
     {
-      "owner": "lanaxzz",
+      "owner": "N0T_L30N",
       "trusted": "",
       "x1": -21520,
       "z1": 3696,
@@ -231999,7 +232064,7 @@
       "area": 94750
     },
     {
-      "owner": "lanaxzz",
+      "owner": "N0T_L30N",
       "trusted": "",
       "x1": 1216,
       "z1": -21312,
@@ -239539,5 +239604,5 @@
       "area": 1482
     }
   ],
-  "time": "2026-12-07 17:38 UTC"
+  "time": "2026-12-08 05:48 UTC"
 }
