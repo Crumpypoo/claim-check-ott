@@ -1,4 +1,46 @@
 
+## 2026-12-09 19:29 UTC
+Total claims: 18435 | Removed: 6 | Added: 13 | Skipped (reclaimed): 5
+
+### Removed
+**KingO2605** — 2 claim(s), 602 blocks total
+  - (22680,15037) → (22717,15050) center (22698,15043) size 37×13
+  - (-14013,-21679) → (-14002,-21668) center (-14008,-21674) size 11×11
+**TNTbomber5201** — 2 claim(s), 1,080 blocks total
+  - (-21363,21510) → (-21345,21544) center (-21354,21527) size 18×34
+  - (-21389,21492) → (-21363,21510) center (-21376,21501) size 26×18
+**m9boss17** — 1 claim(s), 418 blocks total
+  - (15527,22698) → (15549,22717) center (15538,22707) size 22×19
+**Baiceee** — 1 claim(s), 468 blocks total
+  - (5748,-23411) → (5760,-23372) center (5754,-23392) size 12×39
+
+### Added
+**Miaufii** — 2 claim(s), 105,648 blocks total
+  - (-23238,-5984) → (-23233,-5948) center (-23236,-5966) size 5×36
+  - (-23107,-6159) → (-22546,-5971) center (-22827,-6065) size 561×188
+**beamns** — 1 claim(s), 51,417 blocks total
+  - (21715,477) → (21976,674) center (21845,575) size 261×197
+**plzxy** — 1 claim(s), 1,640 blocks total
+  - (-2713,-21140) → (-2672,-21100) center (-2693,-21120) size 41×40
+**KxshhEu** — 1 claim(s), 121 blocks total
+  - (12066,-22968) → (12077,-22957) center (12071,-22963) size 11×11
+**kqsy** — 1 claim(s), 1,122 blocks total
+  - (-21187,1291) → (-21153,1324) center (-21170,1307) size 34×33
+**guy_yoMah** — 1 claim(s), 980 blocks total
+  - (-21552,9456) → (-21532,9505) center (-21542,9480) size 20×49
+**_MariusX7776** — 1 claim(s), 117 blocks total
+  - (-26166,9824) → (-26153,9833) center (-26160,9828) size 13×9
+**spacecomlearn** — 1 claim(s), 884 blocks total
+  - (23167,20883) → (23184,20935) center (23175,20909) size 17×52
+**PeachyFriv** — 1 claim(s), 486 blocks total
+  - (-79,3480) → (-61,3507) center (-70,3493) size 18×27
+**Gatazon** — 1 claim(s), 17,688 blocks total
+  - (-5834,23006) → (-5702,23140) center (-5768,23073) size 132×134
+**Beloost** — 1 claim(s), 364 blocks total
+  - (-11692,-22678) → (-11666,-22664) center (-11679,-22671) size 26×14
+**EdwinTheGamer1** — 1 claim(s), 6,232 blocks total
+  - (-22518,-3224) → (-22436,-3148) center (-22477,-3186) size 82×76
+
 ## 2026-12-09 02:56 UTC
 Total claims: 18433 | Removed: 6 | Added: 18 | Skipped (reclaimed): 3
 
