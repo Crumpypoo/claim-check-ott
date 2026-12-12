@@ -1,4 +1,52 @@
 
+## 2026-12-12 12:33 UTC
+Total claims: 18429 | Removed: 14 | Added: 11 | Skipped (reclaimed): 5
+
+### Removed
+**FossThe12** — 6 claim(s), 3,106 blocks total
+  - (-862,-568) → (-825,-523) center (-844,-546) size 37×45
+  - (-641,-337) → (-631,-324) center (-636,-331) size 10×13
+  - (-885,23) → (-875,35) center (-880,29) size 10×12
+  - (-660,-354) → (-632,-337) center (-646,-346) size 28×17
+  - (-903,51) → (-888,88) center (-896,69) size 15×37
+  - (-895,35) → (-885,51) center (-890,43) size 10×16
+**iLoveAcup** — 2 claim(s), 950 blocks total
+  - (186,-21412) → (211,-21391) center (198,-21402) size 25×21
+  - (193,-21451) → (218,-21434) center (205,-21443) size 25×17
+**Docta_Pebba** — 1 claim(s), 2,350 blocks total
+  - (-395,-22578) → (-345,-22531) center (-370,-22555) size 50×47
+**Afn00** — 1 claim(s), 2,280 blocks total
+  - (-3661,-23590) → (-3604,-23550) center (-3633,-23570) size 57×40
+**IanZombie77** — 1 claim(s), 312 blocks total
+  - (-21819,8474) → (-21793,8486) center (-21806,8480) size 26×12
+**_Kayraepixel** — 1 claim(s), 1,376 blocks total
+  - (20364,-7240) → (20407,-7208) center (20385,-7224) size 43×32
+**purplesylvanas** — 1 claim(s), 820 blocks total
+  - (1588,-23358) → (1629,-23338) center (1608,-23348) size 41×20
+**dr4ko6969** — 1 claim(s), 756 blocks total
+  - (6602,21232) → (6630,21259) center (6616,21245) size 28×27
+
+### Added
+**Falcor71** — 3 claim(s), 6,988 blocks total
+  - (-3433,-21430) → (-3404,-21373) center (-3419,-21402) size 29×57
+  - (-3474,-21456) → (-3433,-21373) center (-3454,-21415) size 41×83
+  - (-3432,-21455) → (-3348,-21432) center (-3390,-21444) size 84×23
+**Yiuma** — 2 claim(s), 32,896 blocks total
+  - (6720,-5824) → (6848,-5696) center (6784,-5760) size 128×128
+  - (6720,-6081) → (6848,-5952) center (6784,-6017) size 128×129
+**Truxz0** — 1 claim(s), 2,350 blocks total
+  - (2580,-4979) → (2627,-4929) center (2603,-4954) size 47×50
+**__sc** — 1 claim(s), 13,671 blocks total
+  - (23228,7700) → (23321,7847) center (23274,7773) size 93×147
+**_MariusX7776** — 1 claim(s), 1,911 blocks total
+  - (-28384,8397) → (-28293,8418) center (-28339,8407) size 91×21
+**NFV12345** — 1 claim(s), 1,258 blocks total
+  - (3867,-22127) → (3901,-22090) center (3884,-22109) size 34×37
+**Garff** — 1 claim(s), 399 blocks total
+  - (23228,4374) → (23247,4395) center (23237,4384) size 19×21
+**fireheart123456** — 1 claim(s), 216 blocks total
+  - (-13585,-23676) → (-13567,-23664) center (-13576,-23670) size 18×12
+
 ## 2026-12-11 22:29 UTC
 Total claims: 18437 | Removed: 9 | Added: 20 | Skipped (reclaimed): 11
 
