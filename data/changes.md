@@ -1,4 +1,62 @@
 
+## 2026-12-15 17:08 UTC
+Total claims: 18458 | Removed: 10 | Added: 23 | Skipped (reclaimed): 14
+
+### Removed
+**lpo_** — 2 claim(s), 2,074 blocks total
+  - (19857,21937) → (19898,21981) center (19877,21959) size 41×44
+  - (19904,21976) → (19919,21994) center (19911,21985) size 15×18
+**JankaPanda** — 2 claim(s), 400 blocks total
+  - (-22390,-14589) → (-22363,-14579) center (-22377,-14584) size 27×10
+  - (-23264,-7965) → (-23251,-7955) center (-23258,-7960) size 13×10
+**GreatOwl60** — 1 claim(s), 3,900 blocks total
+  - (17279,22854) → (17379,22893) center (17329,22873) size 100×39
+**_Gokuthebeast954** — 1 claim(s), 572 blocks total
+  - (21110,19933) → (21136,19955) center (21123,19944) size 26×22
+**Thaddious123** — 1 claim(s), 806 blocks total
+  - (-5591,-23091) → (-5560,-23065) center (-5576,-23078) size 31×26
+**phantomrift67** — 1 claim(s), 3,180 blocks total
+  - (-20896,-845) → (-20836,-792) center (-20866,-819) size 60×53
+**NuttyOaksAK** — 1 claim(s), 121 blocks total
+  - (3511,-21704) → (3522,-21693) center (3516,-21699) size 11×11
+**_rockyroad** — 1 claim(s), 1,600 blocks total
+  - (21944,22995) → (21984,23035) center (21964,23015) size 40×40
+
+### Added
+**3mptyC0ffin** — 9 claim(s), 291,061 blocks total
+  - (-21268,14926) → (-21185,15047) center (-21227,14986) size 83×121
+  - (-23238,-5990) → (-23233,-5948) center (-23236,-5969) size 5×42
+  - (-26504,21752) → (-26440,21866) center (-26472,21809) size 64×114
+  - (-19899,9308) → (-19732,9489) center (-19816,9398) size 167×181
+  - (-23371,-6159) → (-23238,-5681) center (-23305,-5920) size 133×478
+  - (-23952,14320) → (-23885,14379) center (-23919,14349) size 67×59
+  - (-10271,21335) → (-10106,21473) center (-10189,21404) size 165×138
+  - (-23107,-6159) → (-22546,-5971) center (-22827,-6065) size 561×188
+  - (-23515,-6019) → (-23371,-5689) center (-23443,-5854) size 144×330
+**Lim4BarnCat** — 3 claim(s), 1,194 blocks total
+  - (23359,9813) → (23365,9850) center (23362,9831) size 6×37
+  - (23367,9814) → (23382,9853) center (23374,9833) size 15×39
+  - (23350,9807) → (23359,9850) center (23354,9828) size 9×43
+**Zilxe** — 3 claim(s), 116,292 blocks total
+  - (18217,21592) → (18261,21640) center (18239,21616) size 44×48
+  - (-21977,-14652) → (-21757,-14349) center (-21867,-14501) size 220×303
+  - (-2750,12543) → (-2534,12763) center (-2642,12653) size 216×220
+**Bro61** — 2 claim(s), 6,722 blocks total
+  - (20158,-4261) → (20229,-4190) center (20193,-4226) size 71×71
+  - (20441,-4013) → (20482,-3972) center (20461,-3993) size 41×41
+**MayaLilz** — 1 claim(s), 960 blocks total
+  - (-24702,-20985) → (-24670,-20955) center (-24686,-20970) size 32×30
+**Keego_the_dino** — 1 claim(s), 182 blocks total
+  - (23412,9842) → (23425,9856) center (23418,9849) size 13×14
+**_allah_** — 1 claim(s), 441 blocks total
+  - (-27839,-7431) → (-27818,-7410) center (-27829,-7421) size 21×21
+**UnlockPeace** — 1 claim(s), 121 blocks total
+  - (-21092,22149) → (-21081,22160) center (-21087,22154) size 11×11
+**panicked__ghost6** — 1 claim(s), 340 blocks total
+  - (-4361,-21761) → (-4341,-21744) center (-4351,-21753) size 20×17
+**Nebo_1** — 1 claim(s), 1,476 blocks total
+  - (19928,20416) → (19969,20452) center (19948,20434) size 41×36
+
 ## 2026-12-14 23:36 UTC
 Total claims: 18459 | Removed: 24 | Added: 14 | Skipped (reclaimed): 3
 
