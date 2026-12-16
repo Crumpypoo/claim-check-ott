@@ -1,4 +1,39 @@
 
+## 2026-12-16 20:27 UTC
+Total claims: 18459 | Removed: 7 | Added: 8 | Skipped (reclaimed): 4
+
+### Removed
+**warthunderpro10** — 3 claim(s), 726 blocks total
+  - (-4662,-21252) → (-4639,-21230) center (-4651,-21241) size 23×22
+  - (-4645,-21272) → (-4639,-21252) center (-4642,-21262) size 6×20
+  - (-4639,-21272) → (-4629,-21262) center (-4634,-21267) size 10×10
+**_Beamed** — 1 claim(s), 242 blocks total
+  - (22218,-15338) → (22229,-15316) center (22223,-15327) size 11×22
+**H7CK3R_I_YT** — 1 claim(s), 528 blocks total
+  - (-17048,21820) → (-17026,21844) center (-17037,21832) size 22×24
+**MogMochi** — 1 claim(s), 130 blocks total
+  - (-21049,20409) → (-21039,20422) center (-21044,20415) size 10×13
+**valkcure** — 1 claim(s), 399 blocks total
+  - (22741,4894) → (22760,4915) center (22750,4904) size 19×21
+
+### Added
+**BarkFor_Hope** — 1 claim(s), 629 blocks total
+  - (-21492,20743) → (-21455,20760) center (-21474,20751) size 37×17
+**_yowy1248** — 1 claim(s), 121 blocks total
+  - (-16179,22526) → (-16168,22537) center (-16174,22531) size 11×11
+**Myluyi** — 1 claim(s), 121 blocks total
+  - (-848,22353) → (-837,22364) center (-843,22358) size 11×11
+**finitelove0** — 1 claim(s), 726 blocks total
+  - (21545,17406) → (21578,17428) center (21561,17417) size 33×22
+**_ReinoNoMercy** — 1 claim(s), 744 blocks total
+  - (20470,-6997) → (20494,-6966) center (20482,-6982) size 24×31
+**FlawlessMaggie** — 1 claim(s), 39,713 blocks total
+  - (17665,-15995) → (17928,-15844) center (17796,-15920) size 263×151
+**Bro61** — 1 claim(s), 121 blocks total
+  - (20257,-4139) → (20268,-4128) center (20262,-4134) size 11×11
+**cloakedcloverr** — 1 claim(s), 456 blocks total
+  - (-4364,-21787) → (-4345,-21763) center (-4355,-21775) size 19×24
+
 ## 2026-12-16 08:10 UTC
 Total claims: 18462 | Removed: 13 | Added: 31 | Skipped (reclaimed): 14
 
