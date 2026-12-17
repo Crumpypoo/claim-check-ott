@@ -1,4 +1,26 @@
 
+## 2026-12-17 11:57 UTC
+Total claims: 18455 | Removed: 4 | Added: 4 | Skipped (reclaimed): 2
+
+### Removed
+**moondancer20** — 2 claim(s), 2,607 blocks total
+  - (-21879,9203) → (-21846,9249) center (-21863,9226) size 33×46
+  - (-22116,9275) → (-22083,9308) center (-22100,9291) size 33×33
+**TheUnicon9216** — 1 claim(s), 792 blocks total
+  - (-7850,21694) → (-7826,21727) center (-7838,21710) size 24×33
+**spirillum** — 1 claim(s), 1,887 blocks total
+  - (22202,-5392) → (22239,-5341) center (22220,-5367) size 37×51
+
+### Added
+**candysparqlz** — 1 claim(s), 121 blocks total
+  - (22219,9369) → (22230,9380) center (22224,9374) size 11×11
+**cemetaria** — 1 claim(s), 469,908 blocks total
+  - (2956,-30000) → (3982,-29542) center (3469,-29771) size 1026×458
+**LUxirae** — 1 claim(s), 1,840 blocks total
+  - (9666,21063) → (9706,21109) center (9686,21086) size 40×46
+**panicked__ghost6** — 1 claim(s), 247 blocks total
+  - (-4361,-21761) → (-4348,-21742) center (-4355,-21752) size 13×19
+
 ## 2026-12-17 03:36 UTC
 Total claims: 18457 | Removed: 0 | Added: 0 | Skipped (reclaimed): 415
 
