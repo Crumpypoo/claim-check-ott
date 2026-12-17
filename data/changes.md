@@ -1,4 +1,18 @@
 
+## 2026-12-17 21:32 UTC
+Total claims: 18453 | Removed: 1 | Added: 3 | Skipped (reclaimed): 0
+
+### Removed
+**CreampyMC** — 1 claim(s), 252 blocks total
+  - (22866,4735) → (22884,4749) center (22875,4742) size 18×14
+
+### Added
+**scaratch_nl** — 2 claim(s), 1,893 blocks total
+  - (23100,8641) → (23122,8660) center (23111,8650) size 22×19
+  - (23122,8601) → (23147,8660) center (23134,8630) size 25×59
+**Hacker100lv** — 1 claim(s), 1,760 blocks total
+  - (8650,7087) → (8690,7131) center (8670,7109) size 40×44
+
 ## 2026-12-17 17:30 UTC
 Total claims: 18451 | Removed: 0 | Added: 0 | Skipped (reclaimed): 6691
 
