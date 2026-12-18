@@ -8282,7 +8282,7 @@
       "area": 1368
     },
     {
-      "owner": "mineclife_100",
+      "owner": "Arachahn",
       "trusted": "",
       "x1": 4046,
       "z1": 10474,
@@ -37155,6 +37155,45 @@
       "area": 476
     },
     {
+      "owner": "zBitter451",
+      "trusted": "",
+      "x1": -153,
+      "z1": 22490,
+      "x2": -147,
+      "z2": 22564,
+      "cx": -150,
+      "cz": 22527,
+      "width": 6,
+      "height": 74,
+      "area": 444
+    },
+    {
+      "owner": "MaxwellEZ",
+      "trusted": "",
+      "x1": -13531,
+      "z1": 22070,
+      "x2": -13502,
+      "z2": 22103,
+      "cx": -13517,
+      "cz": 22086,
+      "width": 29,
+      "height": 33,
+      "area": 957
+    },
+    {
+      "owner": "Maju_ss",
+      "trusted": "",
+      "x1": -21835,
+      "z1": 22711,
+      "x2": -21804,
+      "z2": 22741,
+      "cx": -21820,
+      "cz": 22726,
+      "width": 31,
+      "height": 30,
+      "area": 930
+    },
+    {
       "owner": "zb_cat47",
       "trusted": "",
       "x1": 2964,
@@ -37220,6 +37259,32 @@
       "area": 110
     },
     {
+      "owner": "_Catuhclysmic",
+      "trusted": "",
+      "x1": -22850,
+      "z1": 10258,
+      "x2": -22838,
+      "z2": 10278,
+      "cx": -22844,
+      "cz": 10268,
+      "width": 12,
+      "height": 20,
+      "area": 240
+    },
+    {
+      "owner": "T0_Xic",
+      "trusted": "",
+      "x1": -21620,
+      "z1": 10307,
+      "x2": -21591,
+      "z2": 10346,
+      "cx": -21606,
+      "cz": 10326,
+      "width": 29,
+      "height": 39,
+      "area": 1131
+    },
+    {
       "owner": "clutchminecraft9",
       "trusted": "",
       "x1": -5126,
@@ -37270,6 +37335,19 @@
       "width": 141,
       "height": 236,
       "area": 33276
+    },
+    {
+      "owner": "_Catuhclysmic",
+      "trusted": "",
+      "x1": -22838,
+      "z1": 10239,
+      "x2": -22825,
+      "z2": 10280,
+      "cx": -22832,
+      "cz": 10259,
+      "width": 13,
+      "height": 41,
+      "area": 533
     },
     {
       "owner": "FORG_E",
@@ -70594,14 +70672,14 @@
       "owner": "6sLastStand",
       "trusted": "",
       "x1": -30013,
-      "z1": -12886,
+      "z1": -12945,
       "x2": -28150,
       "z2": -11723,
       "cx": -29082,
-      "cz": -12305,
+      "cz": -12334,
       "width": 1863,
-      "height": 1163,
-      "area": 2166669
+      "height": 1222,
+      "area": 2276586
     },
     {
       "owner": "Slayersilas",
@@ -92015,7 +92093,7 @@
       "area": 121
     },
     {
-      "owner": "mineclife_100",
+      "owner": "Arachahn",
       "trusted": "",
       "x1": 4020,
       "z1": 10659,
@@ -152790,19 +152868,6 @@
       "area": 1056
     },
     {
-      "owner": "ItsNovaArc",
-      "trusted": "",
-      "x1": 22243,
-      "z1": -12996,
-      "x2": 22265,
-      "z2": -12980,
-      "cx": 22254,
-      "cz": -12988,
-      "width": 22,
-      "height": 16,
-      "area": 352
-    },
-    {
       "owner": "_xwillemienxo",
       "trusted": "",
       "x1": -7413,
@@ -152892,19 +152957,6 @@
       "width": 134,
       "height": 149,
       "area": 19966
-    },
-    {
-      "owner": "_SMHTHREE3",
-      "trusted": "",
-      "x1": 15562,
-      "z1": 22092,
-      "x2": 15576,
-      "z2": 22101,
-      "cx": 15569,
-      "cz": 22096,
-      "width": 14,
-      "height": 9,
-      "area": 126
     },
     {
       "owner": "EinfxchAlexander",
@@ -154426,19 +154478,6 @@
       "width": 81,
       "height": 54,
       "area": 4374
-    },
-    {
-      "owner": "DexPerry",
-      "trusted": "",
-      "x1": -22317,
-      "z1": 18440,
-      "x2": -22293,
-      "z2": 18461,
-      "cx": -22305,
-      "cz": 18450,
-      "width": 24,
-      "height": 21,
-      "area": 504
     },
     {
       "owner": "farsai_03",
@@ -160133,19 +160172,6 @@
       "width": 11,
       "height": 11,
       "area": 121
-    },
-    {
-      "owner": "Puvvvv",
-      "trusted": "",
-      "x1": -20822,
-      "z1": -14282,
-      "x2": -20813,
-      "z2": -14263,
-      "cx": -20818,
-      "cz": -14273,
-      "width": 9,
-      "height": 19,
-      "area": 171
     },
     {
       "owner": "theozinhofofinho",
@@ -239825,5 +239851,5 @@
       "area": 1482
     }
   ],
-  "time": "2026-12-18 16:57 UTC"
+  "time": "2026-12-18 21:20 UTC"
 }
