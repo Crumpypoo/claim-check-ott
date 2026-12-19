@@ -1,4 +1,35 @@
 
+## 2026-12-19 02:47 UTC
+Total claims: 18452 | Removed: 7 | Added: 9 | Skipped (reclaimed): 0
+
+### Removed
+**ntrs563** — 3 claim(s), 3,097 blocks total
+  - (3289,-19617) → (3300,-19588) center (3294,-19603) size 11×29
+  - (3241,-19633) → (3274,-19563) center (3257,-19598) size 33×70
+  - (3277,-19609) → (3289,-19570) center (3283,-19590) size 12×39
+**LennonTYK** — 2 claim(s), 1,025 blocks total
+  - (-20071,20489) → (-20060,20516) center (-20066,20502) size 11×27
+  - (23310,-2080) → (23336,-2052) center (23323,-2066) size 26×28
+**guywithglasses_** — 1 claim(s), 121 blocks total
+  - (-7944,-23265) → (-7933,-23254) center (-7939,-23260) size 11×11
+**Klajo_** — 1 claim(s), 121 blocks total
+  - (-20844,-554) → (-20833,-543) center (-20839,-549) size 11×11
+
+### Added
+**Angel98679** — 6 claim(s), 1,405 blocks total
+  - (20977,-3385) → (20988,-3374) center (20982,-3380) size 11×11
+  - (20977,-3355) → (21014,-3347) center (20995,-3351) size 37×8
+  - (20983,-3370) → (20994,-3359) center (20988,-3365) size 11×11
+  - (20963,-3396) → (20976,-3361) center (20969,-3379) size 13×35
+  - (21008,-3396) → (21013,-3376) center (21010,-3386) size 5×20
+  - (20963,-3409) → (20987,-3396) center (20975,-3403) size 24×13
+**The_Melon_Guy_** — 1 claim(s), 1,015 blocks total
+  - (8238,21315) → (8273,21344) center (8255,21329) size 35×29
+**zitsahoy1** — 1 claim(s), 1,760 blocks total
+  - (21541,-14763) → (21581,-14719) center (21561,-14741) size 40×44
+**TheFlerffyBurr** — 1 claim(s), 1,024 blocks total
+  - (-21184,14448) → (-21152,14480) center (-21168,14464) size 32×32
+
 ## 2026-12-18 21:20 UTC
 Total claims: 18450 | Removed: 0 | Added: 0 | Skipped (reclaimed): 13109
 
