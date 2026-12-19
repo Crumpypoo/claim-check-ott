@@ -1,4 +1,23 @@
 
+## 2026-12-19 16:05 UTC
+Total claims: 18453 | Removed: 3 | Added: 4 | Skipped (reclaimed): 0
+
+### Removed
+**jsw12132** — 3 claim(s), 1,658 blocks total
+  - (22227,2654) → (22244,2672) center (22235,2663) size 17×18
+  - (-12525,-23474) → (-12497,-23433) center (-12511,-23454) size 28×41
+  - (21416,18105) → (21433,18117) center (21424,18111) size 17×12
+
+### Added
+**pl4yer_199** — 1 claim(s), 1,269 blocks total
+  - (-22507,17227) → (-22460,17254) center (-22484,17240) size 47×27
+**EstateWinery** — 1 claim(s), 47,880 blocks total
+  - (22987,-1475) → (23177,-1223) center (23082,-1349) size 190×252
+**chibipumpkin** — 1 claim(s), 441 blocks total
+  - (-453,-21429) → (-432,-21408) center (-443,-21419) size 21×21
+**uncreative245** — 1 claim(s), 273 blocks total
+  - (21193,-10146) → (21214,-10133) center (21203,-10140) size 21×13
+
 ## 2026-12-19 11:05 UTC
 Total claims: 18452 | Removed: 7 | Added: 8 | Skipped (reclaimed): 1
 
