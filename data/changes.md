@@ -1,4 +1,37 @@
 
+## 2026-12-19 11:05 UTC
+Total claims: 18452 | Removed: 7 | Added: 8 | Skipped (reclaimed): 1
+
+### Removed
+**Eleni_09** — 2 claim(s), 656 blocks total
+  - (17387,20811) → (17417,20819) center (17402,20815) size 30×8
+  - (17391,20819) → (17417,20835) center (17404,20827) size 26×16
+**cool_dude775** — 1 claim(s), 143 blocks total
+  - (-17148,-22676) → (-17135,-22665) center (-17142,-22671) size 13×11
+**StarTuna87** — 1 claim(s), 2,990 blocks total
+  - (-23581,15696) → (-23516,15742) center (-23549,15719) size 65×46
+**GemToon** — 1 claim(s), 851 blocks total
+  - (23134,-7481) → (23171,-7458) center (23152,-7470) size 37×23
+**livchocolate** — 1 claim(s), 3,657 blocks total
+  - (482,-22570) → (551,-22517) center (516,-22544) size 69×53
+**S4kss** — 1 claim(s), 1,764 blocks total
+  - (-20642,6181) → (-20593,6217) center (-20618,6199) size 49×36
+
+### Added
+**Aaronty_500** — 3 claim(s), 1,689 blocks total
+  - (22274,-11836) → (22366,-11824) center (22320,-11830) size 92×12
+  - (22367,-11825) → (22387,-11820) center (22377,-11823) size 20×5
+  - (22288,-11819) → (22385,-11814) center (22336,-11817) size 97×5
+**Yumarice** — 2 claim(s), 111,591 blocks total
+  - (-11361,11230) → (-10971,11476) center (-11166,11353) size 390×246
+  - (2977,25393) → (3088,25534) center (3032,25463) size 111×141
+**Zenofrates** — 1 claim(s), 980 blocks total
+  - (9764,22272) → (9792,22307) center (9778,22289) size 28×35
+**CurwaCaralh0** — 1 claim(s), 121 blocks total
+  - (-19424,-20603) → (-19413,-20592) center (-19419,-20598) size 11×11
+**candysparqlz** — 1 claim(s), 3,721 blocks total
+  - (22213,9426) → (22274,9487) center (22243,9456) size 61×61
+
 ## 2026-12-19 02:47 UTC
 Total claims: 18452 | Removed: 7 | Added: 9 | Skipped (reclaimed): 0
 
