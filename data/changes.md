@@ -1,4 +1,33 @@
 
+## 2026-12-20 11:15 UTC
+Total claims: 18463 | Removed: 8 | Added: 5 | Skipped (reclaimed): 1
+
+### Removed
+**BigBosMoM** — 4 claim(s), 941 blocks total
+  - (21589,-10055) → (21601,-10035) center (21595,-10045) size 12×20
+  - (21592,-10035) → (21603,-10024) center (21597,-10030) size 11×11
+  - (21564,-10074) → (21598,-10064) center (21581,-10069) size 34×10
+  - (21561,-10064) → (21566,-10016) center (21563,-10040) size 5×48
+**LunarGaleaflLNR** — 1 claim(s), 336 blocks total
+  - (-22488,-1378) → (-22472,-1357) center (-22480,-1368) size 16×21
+**Shakyshakess** — 1 claim(s), 990 blocks total
+  - (-3334,23364) → (-3304,23397) center (-3319,23380) size 30×33
+**Oosmann58** — 1 claim(s), 121 blocks total
+  - (17013,20292) → (17024,20303) center (17018,20297) size 11×11
+**qxwb** — 1 claim(s), 441 blocks total
+  - (-9145,20727) → (-9124,20748) center (-9135,20737) size 21×21
+
+### Added
+**xXnickmallXx** — 2 claim(s), 668 blocks total
+  - (-7049,21634) → (-7029,21659) center (-7039,21646) size 20×25
+  - (-23357,18173) → (-23345,18187) center (-23351,18180) size 12×14
+**T0_Xic** — 1 claim(s), 5,712 blocks total
+  - (-21630,10266) → (-21562,10350) center (-21596,10308) size 68×84
+**ariiprobs** — 1 claim(s), 121 blocks total
+  - (-16430,-17364) → (-16419,-17353) center (-16425,-17359) size 11×11
+**_Desi_xychora** — 1 claim(s), 510 blocks total
+  - (6478,-22840) → (6512,-22825) center (6495,-22833) size 34×15
+
 ## 2026-12-20 02:29 UTC
 Total claims: 18467 | Removed: 4 | Added: 12 | Skipped (reclaimed): 3
 
