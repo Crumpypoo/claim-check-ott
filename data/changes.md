@@ -1,4 +1,24 @@
 
+## 2026-12-20 20:48 UTC
+Total claims: 18470 | Removed: 2 | Added: 5 | Skipped (reclaimed): 0
+
+### Removed
+**CAL_caro** — 1 claim(s), 130 blocks total
+  - (-18871,-21441) → (-18858,-21431) center (-18865,-21436) size 13×10
+**saparinhoplay** — 1 claim(s), 117 blocks total
+  - (-22729,-20013) → (-22720,-20000) center (-22725,-20007) size 9×13
+
+### Added
+**Dragon_Master141** — 2 claim(s), 906 blocks total
+  - (-22545,-20060) → (-22503,-20041) center (-22524,-20051) size 42×19
+  - (-22562,-20041) → (-22544,-20035) center (-22553,-20038) size 18×6
+**ErrorCode414** — 1 claim(s), 320 blocks total
+  - (4477,-24177) → (4493,-24157) center (4485,-24167) size 16×20
+**_CladKey5115** — 1 claim(s), 209 blocks total
+  - (-24117,-24568) → (-24098,-24557) center (-24108,-24563) size 19×11
+**BLSElizabeth** — 1 claim(s), 510 blocks total
+  - (-13579,-17742) → (-13562,-17712) center (-13571,-17727) size 17×30
+
 ## 2026-12-20 16:22 UTC
 Total claims: 18467 | Removed: 1 | Added: 6 | Skipped (reclaimed): 1
 
