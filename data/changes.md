@@ -1,4 +1,24 @@
 
+## 2026-12-20 16:22 UTC
+Total claims: 18467 | Removed: 1 | Added: 6 | Skipped (reclaimed): 1
+
+### Removed
+**Shp1ffy** — 1 claim(s), 1,640 blocks total
+  - (-20725,-13148) → (-20685,-13107) center (-20705,-13128) size 40×41
+
+### Added
+**BLSElizabeth** — 2 claim(s), 354 blocks total
+  - (-20551,-22981) → (-20539,-22968) center (-20545,-22975) size 12×13
+  - (-20538,-22987) → (-20527,-22969) center (-20533,-22978) size 11×18
+**kailliekat12** — 1 claim(s), 224 blocks total
+  - (-1293,21481) → (-1279,21497) center (-1286,21489) size 14×16
+**Dakkle12** — 1 claim(s), 121 blocks total
+  - (-13493,-21428) → (-13482,-21417) center (-13488,-21423) size 11×11
+**Nsoulsz** — 1 claim(s), 299 blocks total
+  - (-22241,-16082) → (-22228,-16059) center (-22235,-16071) size 13×23
+**Shu_Mi0** — 1 claim(s), 37,976 blocks total
+  - (15002,-21813) → (15204,-21625) center (15103,-21719) size 202×188
+
 ## 2026-12-20 11:15 UTC
 Total claims: 18463 | Removed: 8 | Added: 5 | Skipped (reclaimed): 1
 
