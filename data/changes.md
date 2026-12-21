@@ -1,4 +1,28 @@
 
+## 2026-12-21 02:47 UTC
+Total claims: 18472 | Removed: 4 | Added: 6 | Skipped (reclaimed): 0
+
+### Removed
+**kamissbunni** — 1 claim(s), 128 blocks total
+  - (6794,-23155) → (6802,-23139) center (6798,-23147) size 8×16
+**Bagpuss11** — 1 claim(s), 1,155 blocks total
+  - (-7795,23879) → (-7760,23912) center (-7778,23895) size 35×33
+**LaraLuckyCrafter** — 1 claim(s), 196 blocks total
+  - (23168,-12279) → (23196,-12272) center (23182,-12276) size 28×7
+**Th3SigmaMan** — 1 claim(s), 837 blocks total
+  - (-21811,5088) → (-21784,5119) center (-21798,5103) size 27×31
+
+### Added
+**eliotfalls72** — 4 claim(s), 10,786 blocks total
+  - (13524,18411) → (13552,18513) center (13538,18462) size 28×102
+  - (13826,-11120) → (13868,-11092) center (13847,-11106) size 42×28
+  - (-21468,-16131) → (-21461,-16116) center (-21465,-16124) size 7×15
+  - (-23193,21684) → (-23084,21745) center (-23139,21714) size 109×61
+**_AriesAkana5307** — 1 claim(s), 121 blocks total
+  - (-21910,-278) → (-21899,-267) center (-21905,-273) size 11×11
+**Vaeloria_** — 1 claim(s), 399 blocks total
+  - (11462,-11260) → (11481,-11239) center (11471,-11250) size 19×21
+
 ## 2026-12-20 20:48 UTC
 Total claims: 18470 | Removed: 2 | Added: 5 | Skipped (reclaimed): 0
 
