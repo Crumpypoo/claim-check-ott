@@ -1,4 +1,47 @@
 
+## 2026-12-21 23:50 UTC
+Total claims: 18474 | Removed: 7 | Added: 14 | Skipped (reclaimed): 3
+
+### Removed
+**TheKodiak__TTV** — 4 claim(s), 632 blocks total
+  - (-12992,-22622) → (-12972,-22617) center (-12982,-22620) size 20×5
+  - (-12965,-22647) → (-12960,-22619) center (-12963,-22633) size 5×28
+  - (-13004,-22647) → (-12976,-22641) center (-12990,-22644) size 28×6
+  - (-13017,-22630) → (-12989,-22622) center (-13003,-22626) size 28×8
+**_WarningKoala558** — 3 claim(s), 459 blocks total
+  - (-21543,18889) → (-21532,18900) center (-21538,18894) size 11×11
+  - (-21523,18967) → (-21515,18990) center (-21519,18978) size 8×23
+  - (-21537,18963) → (-21526,18977) center (-21532,18970) size 11×14
+
+### Added
+**voidgamer666** — 2 claim(s), 312 blocks total
+  - (-11713,-2330) → (-11704,-2307) center (-11709,-2319) size 9×23
+  - (-11704,-2329) → (-11699,-2308) center (-11702,-2319) size 5×21
+**CrazyDog131** — 1 claim(s), 7,462 blocks total
+  - (-9028,-784) → (-8937,-702) center (-8983,-743) size 91×82
+**SHLOK88888888** — 1 claim(s), 224 blocks total
+  - (-24861,-3850) → (-24847,-3834) center (-24854,-3842) size 14×16
+**jamlegendthereal** — 1 claim(s), 950 blocks total
+  - (13895,-5719) → (13920,-5681) center (13907,-5700) size 25×38
+**OrangeSlayer223** — 1 claim(s), 1,024 blocks total
+  - (24021,6510) → (24053,6542) center (24037,6526) size 32×32
+**Sinor_diablo** — 1 claim(s), 3,315 blocks total
+  - (-2499,10834) → (-2448,10899) center (-2474,10866) size 51×65
+**_ACNOLOGIA_7475** — 1 claim(s), 504 blocks total
+  - (19236,17316) → (19264,17334) center (19250,17325) size 28×18
+**Rainbow3Crystal** — 1 claim(s), 58,112 blocks total
+  - (14173,21669) → (14429,21896) center (14301,21782) size 256×227
+**RXAidenH** — 1 claim(s), 104 blocks total
+  - (261,-22025) → (269,-22012) center (265,-22019) size 8×13
+**AndiArbeit223** — 1 claim(s), 121 blocks total
+  - (-16457,16403) → (-16446,16414) center (-16452,16408) size 11×11
+**drpnana** — 1 claim(s), 2,214 blocks total
+  - (-1553,-4042) → (-1499,-4001) center (-1526,-4022) size 54×41
+**BLSElizabeth** — 1 claim(s), 884 blocks total
+  - (21994,-10298) → (22046,-10281) center (22020,-10290) size 52×17
+**provenmoss8779** — 1 claim(s), 1,290 blocks total
+  - (21002,18109) → (21032,18152) center (21017,18130) size 30×43
+
 ## 2026-12-21 13:37 UTC
 Total claims: 18470 | Removed: 15 | Added: 13 | Skipped (reclaimed): 0
 
