@@ -1,4 +1,22 @@
 
+## 2026-12-22 04:28 UTC
+Total claims: 18472 | Removed: 4 | Added: 2 | Skipped (reclaimed): 0
+
+### Removed
+**SabinaMary** — 2 claim(s), 608 blocks total
+  - (-20984,18792) → (-20972,18808) center (-20978,18800) size 12×16
+  - (-21010,18792) → (-20984,18808) center (-20997,18800) size 26×16
+**Katsukis01_** — 1 claim(s), 180 blocks total
+  - (-6528,19488) → (-6516,19503) center (-6522,19495) size 12×15
+**undevixx** — 1 claim(s), 792 blocks total
+  - (-20837,12580) → (-20801,12602) center (-20819,12591) size 36×22
+
+### Added
+**dendryte716** — 1 claim(s), 144 blocks total
+  - (-23452,-15102) → (-23436,-15093) center (-23444,-15098) size 16×9
+**Missionski** — 1 claim(s), 6,300 blocks total
+  - (12156,-13118) → (12256,-13055) center (12206,-13087) size 100×63
+
 ## 2026-12-21 23:50 UTC
 Total claims: 18474 | Removed: 7 | Added: 14 | Skipped (reclaimed): 3
 

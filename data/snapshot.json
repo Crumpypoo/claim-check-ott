@@ -65053,19 +65053,6 @@
       "area": 231
     },
     {
-      "owner": "Katsukis01_",
-      "trusted": "",
-      "x1": -6528,
-      "z1": 19488,
-      "x2": -6516,
-      "z2": 19503,
-      "cx": -6522,
-      "cz": 19495,
-      "width": 12,
-      "height": 15,
-      "area": 180
-    },
-    {
       "owner": "SHLOK88888888",
       "trusted": "",
       "x1": -24861,
@@ -66457,6 +66444,19 @@
       "area": 20280
     },
     {
+      "owner": "dendryte716",
+      "trusted": "",
+      "x1": -23452,
+      "z1": -15102,
+      "x2": -23436,
+      "z2": -15093,
+      "cx": -23444,
+      "cz": -15098,
+      "width": 16,
+      "height": 9,
+      "area": 144
+    },
+    {
       "owner": "StrafeToOutplay",
       "trusted": "",
       "x1": -11314,
@@ -66468,6 +66468,19 @@
       "width": 24,
       "height": 44,
       "area": 1056
+    },
+    {
+      "owner": "Missionski",
+      "trusted": "",
+      "x1": 12156,
+      "z1": -13118,
+      "x2": 12256,
+      "z2": -13055,
+      "cx": 12206,
+      "cz": -13087,
+      "width": 100,
+      "height": 63,
+      "area": 6300
     },
     {
       "owner": "Rainbow3Crystal",
@@ -69549,19 +69562,6 @@
       "width": 14,
       "height": 15,
       "area": 210
-    },
-    {
-      "owner": "SabinaMary",
-      "trusted": "",
-      "x1": -20984,
-      "z1": 18792,
-      "x2": -20972,
-      "z2": 18808,
-      "cx": -20978,
-      "cz": 18800,
-      "width": 12,
-      "height": 16,
-      "area": 192
     },
     {
       "owner": "Savedave82",
@@ -82081,19 +82081,6 @@
       "width": 15,
       "height": 13,
       "area": 195
-    },
-    {
-      "owner": "SabinaMary",
-      "trusted": "",
-      "x1": -21010,
-      "z1": 18792,
-      "x2": -20984,
-      "z2": 18808,
-      "cx": -20997,
-      "cz": 18800,
-      "width": 26,
-      "height": 16,
-      "area": 416
     },
     {
       "owner": "jony115112",
@@ -95864,7 +95851,7 @@
     },
     {
       "owner": "Ent_NZ",
-      "trusted": "EntNZ",
+      "trusted": "",
       "x1": 3681,
       "z1": 23471,
       "x2": 5339,
@@ -148719,19 +148706,6 @@
       "width": 24,
       "height": 15,
       "area": 360
-    },
-    {
-      "owner": "undevixx",
-      "trusted": "",
-      "x1": -20837,
-      "z1": 12580,
-      "x2": -20801,
-      "z2": 12602,
-      "cx": -20819,
-      "cz": 12591,
-      "width": 36,
-      "height": 22,
-      "area": 792
     },
     {
       "owner": "FlukeyFaun84",
@@ -240163,5 +240137,5 @@
       "area": 1482
     }
   ],
-  "time": "2026-12-21 23:50 UTC"
+  "time": "2026-12-22 04:28 UTC"
 }
