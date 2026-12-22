@@ -1,4 +1,28 @@
 
+## 2026-12-22 13:00 UTC
+Total claims: 18466 | Removed: 7 | Added: 3 | Skipped (reclaimed): 2
+
+### Removed
+**Solars_01** — 3 claim(s), 1,167 blocks total
+  - (16873,20060) → (16911,20074) center (16892,20067) size 38×14
+  - (16873,20052) → (16913,20060) center (16893,20056) size 40×8
+  - (16874,20074) → (16909,20083) center (16891,20078) size 35×9
+**Lauugrey** — 2 claim(s), 2,015 blocks total
+  - (-23145,-6488) → (-23134,-6475) center (-23140,-6482) size 11×13
+  - (-7252,21501) → (-7204,21540) center (-7228,21520) size 48×39
+**MasterKodaGaming** — 1 claim(s), 120 blocks total
+  - (6024,-22247) → (6039,-22239) center (6031,-22243) size 15×8
+**NeroShiba** — 1 claim(s), 450 blocks total
+  - (22310,23412) → (22325,23442) center (22317,23427) size 15×30
+
+### Added
+**Zenofrates** — 1 claim(s), 29,987 blocks total
+  - (9401,23254) → (9558,23445) center (9479,23349) size 157×191
+**XStinkyTunaX** — 1 claim(s), 357 blocks total
+  - (7175,-17193) → (7196,-17176) center (7185,-17185) size 21×17
+**xDepo** — 1 claim(s), 133,168 blocks total
+  - (-7728,-5843) → (-7322,-5515) center (-7525,-5679) size 406×328
+
 ## 2026-12-22 04:28 UTC
 Total claims: 18472 | Removed: 4 | Added: 2 | Skipped (reclaimed): 0
 
