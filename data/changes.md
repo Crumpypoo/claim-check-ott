@@ -1,4 +1,37 @@
 
+## 2026-12-22 22:32 UTC
+Total claims: 18474 | Removed: 3 | Added: 12 | Skipped (reclaimed): 1
+
+### Removed
+**lixvep** — 1 claim(s), 198 blocks total
+  - (15203,-20924) → (15212,-20902) center (15207,-20913) size 9×22
+**4738_** — 1 claim(s), 598 blocks total
+  - (20282,13869) → (20308,13892) center (20295,13880) size 26×23
+**scepptre** — 1 claim(s), 360 blocks total
+  - (23332,5007) → (23352,5025) center (23342,5016) size 20×18
+
+### Added
+**PREMBEAR27** — 2 claim(s), 573 blocks total
+  - (-13998,18082) → (-13975,18101) center (-13987,18091) size 23×19
+  - (-13995,18101) → (-13978,18109) center (-13987,18105) size 17×8
+**vikaq** — 2 claim(s), 27,746 blocks total
+  - (8823,23028) → (8874,23104) center (8848,23066) size 51×76
+  - (8713,22922) → (8823,23139) center (8768,23030) size 110×217
+**AndiArbeit223** — 2 claim(s), 1,788 blocks total
+  - (-16443,16503) → (-16408,16551) center (-16426,16527) size 35×48
+  - (-16446,16403) → (-16434,16412) center (-16440,16407) size 12×9
+**Green102Giant** — 2 claim(s), 642 blocks total
+  - (3705,-11797) → (3719,-11782) center (3712,-11790) size 14×15
+  - (3687,-11771) → (3714,-11755) center (3700,-11763) size 27×16
+**Chelophyll** — 1 claim(s), 165 blocks total
+  - (22025,-12800) → (22040,-12789) center (22032,-12795) size 15×11
+**Meglodon129** — 1 claim(s), 1,144 blocks total
+  - (21304,-1908) → (21348,-1882) center (21326,-1895) size 44×26
+**FabledBlaze** — 1 claim(s), 238 blocks total
+  - (-13050,22847) → (-13036,22864) center (-13043,22855) size 14×17
+**12Pheonix34** — 1 claim(s), 924 blocks total
+  - (3652,-11782) → (3680,-11749) center (3666,-11766) size 28×33
+
 ## 2026-12-22 13:00 UTC
 Total claims: 18466 | Removed: 7 | Added: 3 | Skipped (reclaimed): 2
 
