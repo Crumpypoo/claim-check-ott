@@ -1,4 +1,30 @@
 
+## 2026-12-23 12:45 UTC
+Total claims: 18469 | Removed: 1 | Added: 10 | Skipped (reclaimed): 5
+
+### Removed
+**_luisthe2020** — 1 claim(s), 493 blocks total
+  - (-1948,-21288) → (-1919,-21271) center (-1934,-21280) size 29×17
+
+### Added
+**Zoe124** — 4 claim(s), 137,517 blocks total
+  - (-3904,2880) → (-3776,3008) center (-3840,2944) size 128×128
+  - (-3948,3008) → (-3559,3303) center (-3754,3155) size 389×295
+  - (324,1290) → (450,1337) center (387,1313) size 126×47
+  - (325,1337) → (401,1343) center (363,1340) size 76×6
+**Negative_xo** — 1 claim(s), 22,080 blocks total
+  - (-7166,214) → (-6974,329) center (-7070,271) size 192×115
+**Estell** — 1 claim(s), 21,112 blocks total
+  - (-14686,-21336) → (-14570,-21154) center (-14628,-21245) size 116×182
+**TheMasterKungFu** — 1 claim(s), 304 blocks total
+  - (-6428,-20098) → (-6412,-20079) center (-6420,-20089) size 16×19
+**Sleepy_Bear3** — 1 claim(s), 1,558 blocks total
+  - (21392,4497) → (21430,4538) center (21411,4517) size 38×41
+**_MariusX7776** — 1 claim(s), 2,592 blocks total
+  - (-28293,8334) → (-28269,8442) center (-28281,8388) size 24×108
+**6sLastStand** — 1 claim(s), 2,406,996 blocks total
+  - (-30013,-13015) → (-28150,-11723) center (-29082,-12369) size 1863×1292
+
 ## 2026-12-23 03:43 UTC
 Total claims: 18465 | Removed: 15 | Added: 11 | Skipped (reclaimed): 5
 
