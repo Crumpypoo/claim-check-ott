@@ -1,4 +1,48 @@
 
+## 2026-12-23 03:43 UTC
+Total claims: 18465 | Removed: 15 | Added: 11 | Skipped (reclaimed): 5
+
+### Removed
+**makin_a_big_hole** — 10 claim(s), 3,155 blocks total
+  - (22616,-6132) → (22626,-6119) center (22621,-6126) size 10×13
+  - (22596,-6147) → (22607,-6136) center (22601,-6142) size 11×11
+  - (22646,-6124) → (22657,-6113) center (22651,-6119) size 11×11
+  - (22629,-6137) → (22635,-6110) center (22632,-6124) size 6×27
+  - (-4331,23148) → (-4303,23158) center (-4317,23153) size 28×10
+  - (-33,22884) → (3,22934) center (-15,22909) size 36×50
+  - (22617,-6158) → (22627,-6147) center (22622,-6153) size 10×11
+  - (-22641,-2801) → (-22631,-2791) center (-22636,-2796) size 10×10
+  - (22652,-6140) → (22663,-6129) center (22657,-6135) size 11×11
+  - (22612,-6147) → (22627,-6133) center (22619,-6140) size 15×14
+**Therealjax777** — 2 claim(s), 1,290 blocks total
+  - (14662,22634) → (14720,22654) center (14691,22644) size 58×20
+  - (-21579,-13433) → (-21569,-13420) center (-21574,-13427) size 10×13
+**Clark15hunter20** — 1 claim(s), 110 blocks total
+  - (-23055,-1174) → (-23045,-1163) center (-23050,-1169) size 10×11
+**Roarito** — 1 claim(s), 368 blocks total
+  - (20682,14464) → (20698,14487) center (20690,14475) size 16×23
+**_WolfChildX5002** — 1 claim(s), 874 blocks total
+  - (-5753,23379) → (-5715,23402) center (-5734,23390) size 38×23
+
+### Added
+**JayDiMF** — 5 claim(s), 40,386 blocks total
+  - (22270,4342) → (22343,4405) center (22306,4373) size 73×63
+  - (22147,4347) → (22204,4451) center (22175,4399) size 57×104
+  - (22270,4570) → (22432,4609) center (22351,4589) size 162×39
+  - (22218,4343) → (22270,4448) center (22244,4395) size 52×105
+  - (22147,4451) → (22270,4598) center (22208,4524) size 123×147
+**LightningLegendB** — 2 claim(s), 524,900 blocks total
+  - (3753,-11739) → (4095,-11599) center (3924,-11669) size 342×140
+  - (3633,-11599) → (4415,-10989) center (4024,-11294) size 782×610
+**makin_a_big_hole** — 1 claim(s), 175 blocks total
+  - (4572,-18556) → (4597,-18549) center (4584,-18553) size 25×7
+**BLXCKSTXRS6** — 1 claim(s), 170 blocks total
+  - (22822,5183) → (22832,5200) center (22827,5191) size 10×17
+**Sixten__** — 1 claim(s), 121 blocks total
+  - (15754,14852) → (15765,14863) center (15759,14857) size 11×11
+**Silvexel** — 1 claim(s), 1,650 blocks total
+  - (-16790,8379) → (-16740,8412) center (-16765,8395) size 50×33
+
 ## 2026-12-22 22:32 UTC
 Total claims: 18474 | Removed: 3 | Added: 12 | Skipped (reclaimed): 1
 
