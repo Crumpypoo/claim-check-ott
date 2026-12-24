@@ -1,4 +1,37 @@
 
+## 2026-12-24 12:51 UTC
+Total claims: 18487 | Removed: 1 | Added: 15 | Skipped (reclaimed): 7
+
+### Removed
+**AdhdModeOn** — 1 claim(s), 9,660 blocks total
+  - (-16444,-11075) → (-16352,-10970) center (-16398,-11023) size 92×105
+
+### Added
+**xkaleighx** — 3 claim(s), 230,020 blocks total
+  - (22725,-6735) → (22741,-6717) center (22733,-6726) size 16×18
+  - (-22243,20092) → (-21932,20410) center (-22088,20251) size 311×318
+  - (-22818,19859) → (-22400,20172) center (-22609,20015) size 418×313
+**_MariusX7776** — 3 claim(s), 6,504 blocks total
+  - (-28424,8418) → (-28406,8442) center (-28415,8430) size 18×24
+  - (-28424,8334) → (-28384,8418) center (-28404,8376) size 40×84
+  - (-28406,8418) → (-28293,8442) center (-28350,8430) size 113×24
+**friendman67** — 2 claim(s), 261 blocks total
+  - (23797,-12791) → (23803,-12773) center (23800,-12782) size 6×18
+  - (23717,-12737) → (23734,-12728) center (23725,-12733) size 17×9
+**Jayoge** — 2 claim(s), 307 blocks total
+  - (22612,2550) → (22629,2561) center (22620,2555) size 17×11
+  - (10185,-5247) → (10195,-5235) center (10190,-5241) size 10×12
+**rollypollyXDlol** — 1 claim(s), 800 blocks total
+  - (-16459,-21307) → (-16434,-21275) center (-16447,-21291) size 25×32
+**Aero_Cat** — 1 claim(s), 114,862 blocks total
+  - (23267,-14213) → (23520,-13759) center (23393,-13986) size 253×454
+**bullet_muncher** — 1 claim(s), 156 blocks total
+  - (-17619,-22633) → (-17606,-22621) center (-17613,-22627) size 13×12
+**Deleraa** — 1 claim(s), 7,820 blocks total
+  - (8228,9503) → (8320,9588) center (8274,9545) size 92×85
+**XStinkyTunaX** — 1 claim(s), 990 blocks total
+  - (7175,-17209) → (7205,-17176) center (7190,-17193) size 30×33
+
 ## 2026-12-24 03:47 UTC
 Total claims: 18480 | Removed: 4 | Added: 11 | Skipped (reclaimed): 3
 
