@@ -1,4 +1,48 @@
 
+## 2026-12-24 22:14 UTC
+Total claims: 18491 | Removed: 7 | Added: 13 | Skipped (reclaimed): 2
+
+### Removed
+**JBlackVelvet** — 3 claim(s), 1,207 blocks total
+  - (-13637,-21003) → (-13543,-20995) center (-13590,-20999) size 94×8
+  - (-13555,-21017) → (-13543,-21003) center (-13549,-21010) size 12×14
+  - (13158,22036) → (13165,22077) center (13161,22056) size 7×41
+**MinishLink_** — 1 claim(s), 1,040 blocks total
+  - (-7434,-21048) → (-7382,-21028) center (-7408,-21038) size 52×20
+**OwenBTW12** — 1 claim(s), 121 blocks total
+  - (10378,-22385) → (10389,-22374) center (10383,-22380) size 11×11
+**LoLx_xLoL** — 1 claim(s), 150 blocks total
+  - (22320,4609) → (22330,4624) center (22325,4616) size 10×15
+**Shadowking827** — 1 claim(s), 4,012 blocks total
+  - (-1157,1637) → (-1098,1705) center (-1128,1671) size 59×68
+
+### Added
+**jack04557** — 2 claim(s), 377 blocks total
+  - (-9083,14939) → (-9072,14950) center (-9078,14944) size 11×11
+  - (-10624,-2992) → (-10608,-2976) center (-10616,-2984) size 16×16
+**DangerPaws** — 1 claim(s), 24,140 blocks total
+  - (-28546,28749) → (-28404,28919) center (-28475,28834) size 142×170
+**Meglodon129** — 1 claim(s), 1,344 blocks total
+  - (12409,4751) → (12457,4779) center (12433,4765) size 48×28
+**Sleepy_Bear3** — 1 claim(s), 4,488 blocks total
+  - (-14701,-12863) → (-14635,-12795) center (-14668,-12829) size 66×68
+**Shadowking827** — 1 claim(s), 28,968 blocks total
+  - (-18362,-21084) → (-18220,-20880) center (-18291,-20982) size 142×204
+**AuraAurea** — 1 claim(s), 71,264 blocks total
+  - (-17074,-9561) → (-16802,-9299) center (-16938,-9430) size 272×262
+**provenmoss8779** — 1 claim(s), 2,970 blocks total
+  - (-14618,-10885) → (-14573,-10819) center (-14596,-10852) size 45×66
+**KINGMAXIMUS1ST** — 1 claim(s), 102 blocks total
+  - (-6635,-23285) → (-6629,-23268) center (-6632,-23277) size 6×17
+**BLSElizabeth** — 1 claim(s), 2,848 blocks total
+  - (-13890,2493) → (-13801,2525) center (-13846,2509) size 89×32
+**MinishLink_** — 1 claim(s), 2,176 blocks total
+  - (-7191,-21100) → (-7157,-21036) center (-7174,-21068) size 34×64
+**Negative_xo** — 1 claim(s), 30,750 blocks total
+  - (-7166,144) → (-7016,349) center (-7091,246) size 150×205
+**ItzPumpkinLord** — 1 claim(s), 850 blocks total
+  - (-3409,-21194) → (-3375,-21169) center (-3392,-21182) size 34×25
+
 ## 2026-12-24 12:51 UTC
 Total claims: 18487 | Removed: 1 | Added: 15 | Skipped (reclaimed): 7
 
