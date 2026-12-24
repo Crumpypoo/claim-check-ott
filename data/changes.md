@@ -1,4 +1,38 @@
 
+## 2026-12-24 03:47 UTC
+Total claims: 18480 | Removed: 4 | Added: 11 | Skipped (reclaimed): 3
+
+### Removed
+**Overflorda** — 2 claim(s), 447 blocks total
+  - (-22257,-20973) → (-22242,-20966) center (-22250,-20970) size 15×7
+  - (-22241,-20991) → (-22222,-20973) center (-22232,-20982) size 19×18
+**_xshadow77773** — 2 claim(s), 406 blocks total
+  - (-21000,17500) → (-20993,17534) center (-20997,17517) size 7×34
+  - (-21017,17483) → (-21003,17495) center (-21010,17489) size 14×12
+
+### Added
+**gintokii_i** — 2 claim(s), 1,711 blocks total
+  - (-4102,22531) → (-4049,22558) center (-4076,22544) size 53×27
+  - (-23090,-17964) → (-23062,-17954) center (-23076,-17959) size 28×10
+**TacoFae** — 1 claim(s), 490,518 blocks total
+  - (24683,11556) → (25370,12270) center (25026,11913) size 687×714
+**strudelFoxhound** — 1 claim(s), 3,304 blocks total
+  - (-21177,-10457) → (-21118,-10401) center (-21148,-10429) size 59×56
+**Megira666** — 1 claim(s), 172,666 blocks total
+  - (5685,13223) → (6143,13600) center (5914,13411) size 458×377
+**sals420** — 1 claim(s), 1,428 blocks total
+  - (-13195,-21356) → (-13161,-21314) center (-13178,-21335) size 34×42
+**MinishLink_** — 1 claim(s), 1,040 blocks total
+  - (-7434,-21048) → (-7382,-21028) center (-7408,-21038) size 52×20
+**BareIceBear** — 1 claim(s), 1,495 blocks total
+  - (5800,-5728) → (5865,-5705) center (5832,-5717) size 65×23
+**Vaeloria_** — 1 claim(s), 120 blocks total
+  - (11481,-11265) → (11493,-11255) center (11487,-11260) size 12×10
+**shadowwuzhereXD** — 1 claim(s), 7,980 blocks total
+  - (-16889,22397) → (-16794,22481) center (-16842,22439) size 95×84
+**Naaamiiii** — 1 claim(s), 3,850 blocks total
+  - (21360,-8946) → (21430,-8891) center (21395,-8919) size 70×55
+
 ## 2026-12-23 22:19 UTC
 Total claims: 18476 | Removed: 6 | Added: 18 | Skipped (reclaimed): 5
 
