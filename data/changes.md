@@ -1,4 +1,28 @@
 
+## 2026-12-25 03:30 UTC
+Total claims: 18489 | Removed: 6 | Added: 4 | Skipped (reclaimed): 0
+
+### Removed
+**MaxeticYT** — 3 claim(s), 360 blocks total
+  - (-23136,-18333) → (-23124,-18323) center (-23130,-18328) size 12×10
+  - (-23124,-18328) → (-23097,-18323) center (-23111,-18326) size 27×5
+  - (-23059,-18359) → (-23052,-18344) center (-23056,-18352) size 7×15
+**flamedown** — 2 claim(s), 300 blocks total
+  - (7608,23117) → (7624,23126) center (7616,23121) size 16×9
+  - (7584,23029) → (7596,23042) center (7590,23035) size 12×13
+**LiaPrim** — 1 claim(s), 119 blocks total
+  - (9459,23020) → (9476,23027) center (9467,23023) size 17×7
+
+### Added
+**BlakeCraftLe** — 1 claim(s), 540 blocks total
+  - (-8587,10453) → (-8567,10480) center (-8577,10466) size 20×27
+**Mayoon300ping** — 1 claim(s), 224 blocks total
+  - (22611,2542) → (22639,2550) center (22625,2546) size 28×8
+**silentworms** — 1 claim(s), 420 blocks total
+  - (-16387,-17568) → (-16366,-17548) center (-16377,-17558) size 21×20
+**makin_a_big_hole** — 1 claim(s), 110 blocks total
+  - (4573,-18566) → (4584,-18556) center (4578,-18561) size 11×10
+
 ## 2026-12-24 22:14 UTC
 Total claims: 18491 | Removed: 7 | Added: 13 | Skipped (reclaimed): 2
 

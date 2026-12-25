@@ -48049,6 +48049,32 @@
       "area": 1332
     },
     {
+      "owner": "BlakeCraftLe",
+      "trusted": "",
+      "x1": -8587,
+      "z1": 10453,
+      "x2": -8567,
+      "z2": 10480,
+      "cx": -8577,
+      "cz": 10466,
+      "width": 20,
+      "height": 27,
+      "area": 540
+    },
+    {
+      "owner": "Mayoon300ping",
+      "trusted": "",
+      "x1": 22611,
+      "z1": 2542,
+      "x2": 22639,
+      "z2": 2550,
+      "cx": 22625,
+      "cz": 2546,
+      "width": 28,
+      "height": 8,
+      "area": 224
+    },
+    {
       "owner": "Nikthepick",
       "trusted": "",
       "x1": -5068,
@@ -48088,6 +48114,19 @@
       "area": 4096
     },
     {
+      "owner": "silentworms",
+      "trusted": "",
+      "x1": -16387,
+      "z1": -17568,
+      "x2": -16366,
+      "z2": -17548,
+      "cx": -16377,
+      "cz": -17558,
+      "width": 21,
+      "height": 20,
+      "area": 420
+    },
+    {
       "owner": "Twitch4227",
       "trusted": "",
       "x1": -7442,
@@ -48099,6 +48138,19 @@
       "width": 145,
       "height": 58,
       "area": 8410
+    },
+    {
+      "owner": "makin_a_big_hole",
+      "trusted": "",
+      "x1": 4573,
+      "z1": -18566,
+      "x2": 4584,
+      "z2": -18556,
+      "cx": 4578,
+      "cz": -18561,
+      "width": 11,
+      "height": 10,
+      "area": 110
     },
     {
       "owner": "CorporealWhisk",
@@ -143105,19 +143157,6 @@
       "area": 897
     },
     {
-      "owner": "LiaPrim",
-      "trusted": "",
-      "x1": 9459,
-      "z1": 23020,
-      "x2": 9476,
-      "z2": 23027,
-      "cx": 9467,
-      "cz": 23023,
-      "width": 17,
-      "height": 7,
-      "area": 119
-    },
-    {
       "owner": "Dr_Frosty5",
       "trusted": "",
       "x1": 15945,
@@ -144169,32 +144208,6 @@
       "width": 15,
       "height": 17,
       "area": 255
-    },
-    {
-      "owner": "flamedown",
-      "trusted": "",
-      "x1": 7608,
-      "z1": 23117,
-      "x2": 7624,
-      "z2": 23126,
-      "cx": 7616,
-      "cz": 23121,
-      "width": 16,
-      "height": 9,
-      "area": 144
-    },
-    {
-      "owner": "flamedown",
-      "trusted": "",
-      "x1": 7584,
-      "z1": 23029,
-      "x2": 7596,
-      "z2": 23042,
-      "cx": 7590,
-      "cz": 23035,
-      "width": 12,
-      "height": 13,
-      "area": 156
     },
     {
       "owner": "Glory_Pride",
@@ -223003,32 +223016,6 @@
       "area": 1430
     },
     {
-      "owner": "MaxeticYT",
-      "trusted": "",
-      "x1": -23136,
-      "z1": -18333,
-      "x2": -23124,
-      "z2": -18323,
-      "cx": -23130,
-      "cz": -18328,
-      "width": 12,
-      "height": 10,
-      "area": 120
-    },
-    {
-      "owner": "MaxeticYT",
-      "trusted": "",
-      "x1": -23124,
-      "z1": -18328,
-      "x2": -23097,
-      "z2": -18323,
-      "cx": -23111,
-      "cz": -18326,
-      "width": 27,
-      "height": 5,
-      "area": 135
-    },
-    {
       "owner": "Lupineze",
       "trusted": "",
       "x1": -23416,
@@ -223040,19 +223027,6 @@
       "width": 42,
       "height": 79,
       "area": 3318
-    },
-    {
-      "owner": "MaxeticYT",
-      "trusted": "",
-      "x1": -23059,
-      "z1": -18359,
-      "x2": -23052,
-      "z2": -18344,
-      "cx": -23056,
-      "cz": -18352,
-      "width": 7,
-      "height": 15,
-      "area": 105
     },
     {
       "owner": "reecearony",
@@ -240384,5 +240358,5 @@
       "area": 1482
     }
   ],
-  "time": "2026-12-24 22:14 UTC"
+  "time": "2026-12-25 03:30 UTC"
 }
