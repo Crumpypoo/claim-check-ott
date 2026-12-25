@@ -1,4 +1,44 @@
 
+## 2026-12-25 22:13 UTC
+Total claims: 18485 | Removed: 10 | Added: 8 | Skipped (reclaimed): 2
+
+### Removed
+**makin_a_big_hole** — 2 claim(s), 285 blocks total
+  - (4573,-18566) → (4584,-18556) center (4578,-18561) size 11×10
+  - (4572,-18556) → (4597,-18549) center (4584,-18553) size 25×7
+**gamingcomrade360** — 2 claim(s), 949 blocks total
+  - (-14835,21577) → (-14816,21590) center (-14826,21583) size 19×13
+  - (-14838,21604) → (-14799,21622) center (-14819,21613) size 39×18
+**_Mohammed_18016** — 2 claim(s), 616 blocks total
+  - (23335,-7523) → (23351,-7516) center (23343,-7520) size 16×7
+  - (23276,-7520) → (23312,-7506) center (23294,-7513) size 36×14
+**Nonify** — 1 claim(s), 483 blocks total
+  - (-7300,21843) → (-7277,21864) center (-7289,21853) size 23×21
+**Condog2** — 1 claim(s), 110 blocks total
+  - (-21036,-18224) → (-21031,-18202) center (-21034,-18213) size 5×22
+**_DarcyTrix44** — 1 claim(s), 532 blocks total
+  - (-9294,20558) → (-9266,20577) center (-9280,20567) size 28×19
+**_Tigerchief08** — 1 claim(s), 555 blocks total
+  - (-21752,-14033) → (-21737,-13996) center (-21745,-14015) size 15×37
+
+### Added
+**56412378978798** — 1 claim(s), 450 blocks total
+  - (-18921,-13456) → (-18896,-13438) center (-18909,-13447) size 25×18
+**tamiibbm** — 1 claim(s), 19,776 blocks total
+  - (-11767,822) → (-11671,1028) center (-11719,925) size 96×206
+**masterky2015** — 1 claim(s), 285 blocks total
+  - (-6142,22767) → (-6085,22772) center (-6114,22769) size 57×5
+**makin_a_big_hole** — 1 claim(s), 1,395 blocks total
+  - (-11080,-20100) → (-11049,-20055) center (-11065,-20078) size 31×45
+**Nilliy** — 1 claim(s), 16,779 blocks total
+  - (7503,24277) → (7622,24418) center (7562,24347) size 119×141
+**SeamusVXS** — 1 claim(s), 121 blocks total
+  - (-28429,28392) → (-28418,28403) center (-28424,28397) size 11×11
+**FosterTheCherry** — 1 claim(s), 31,584 blocks total
+  - (-23697,13187) → (-23529,13375) center (-23613,13281) size 168×188
+**Arachnezar** — 1 claim(s), 5,519,680 blocks total
+  - (-7528,25719) → (-5648,28655) center (-6588,27187) size 1880×2936
+
 ## 2026-12-25 12:42 UTC
 Total claims: 18489 | Removed: 0 | Added: 0 | Skipped (reclaimed): 7349
 
