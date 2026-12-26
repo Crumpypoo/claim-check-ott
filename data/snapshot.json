@@ -42550,6 +42550,19 @@
       "area": 120
     },
     {
+      "owner": "BobBertsonHEHEHE",
+      "trusted": "",
+      "x1": 20581,
+      "z1": -7818,
+      "x2": 20599,
+      "z2": -7805,
+      "cx": 20590,
+      "cz": -7812,
+      "width": 18,
+      "height": 13,
+      "area": 234
+    },
+    {
       "owner": "Liverouge225",
       "trusted": "",
       "x1": -4407,
@@ -42602,6 +42615,19 @@
       "area": 224
     },
     {
+      "owner": "Shad_OnTheWay",
+      "trusted": "",
+      "x1": 15863,
+      "z1": 9102,
+      "x2": 15881,
+      "z2": 9124,
+      "cx": 15872,
+      "cz": 9113,
+      "width": 18,
+      "height": 22,
+      "area": 396
+    },
+    {
       "owner": "_PLEARBOY",
       "trusted": "",
       "x1": 2352,
@@ -42613,6 +42639,19 @@
       "width": 16,
       "height": 19,
       "area": 304
+    },
+    {
+      "owner": "EnderErnests",
+      "trusted": "",
+      "x1": 4701,
+      "z1": -12711,
+      "x2": 4734,
+      "z2": -12678,
+      "cx": 4717,
+      "cz": -12695,
+      "width": 33,
+      "height": 33,
+      "area": 1089
     },
     {
       "owner": "_TBC_",
@@ -42782,6 +42821,19 @@
       "width": 16,
       "height": 19,
       "area": 304
+    },
+    {
+      "owner": "PFloats",
+      "trusted": "",
+      "x1": 747,
+      "z1": -12356,
+      "x2": 826,
+      "z2": -12269,
+      "cx": 786,
+      "cz": -12313,
+      "width": 79,
+      "height": 87,
+      "area": 6873
     },
     {
       "owner": "SoSweets2018",
@@ -71647,14 +71699,14 @@
       "owner": "jackistaken",
       "trusted": "",
       "x1": 16346,
-      "z1": -26864,
+      "z1": -26885,
       "x2": 20077,
       "z2": -25002,
       "cx": 18211,
-      "cz": -25933,
+      "cz": -25944,
       "width": 3731,
-      "height": 1862,
-      "area": 6947122
+      "height": 1883,
+      "area": 7025473
     },
     {
       "owner": "Yiuma",
@@ -143365,19 +143417,6 @@
       "area": 7904
     },
     {
-      "owner": "Gixer1",
-      "trusted": "",
-      "x1": -23010,
-      "z1": 12647,
-      "x2": -22914,
-      "z2": 12655,
-      "cx": -22962,
-      "cz": 12651,
-      "width": 96,
-      "height": 8,
-      "area": 768
-    },
-    {
       "owner": "UnSaidHallo",
       "trusted": "",
       "x1": -15009,
@@ -149356,19 +149395,6 @@
       "width": 35,
       "height": 46,
       "area": 1610
-    },
-    {
-      "owner": "Benettkeee",
-      "trusted": "",
-      "x1": 21477,
-      "z1": 2060,
-      "x2": 21507,
-      "z2": 2096,
-      "cx": 21492,
-      "cz": 2078,
-      "width": 30,
-      "height": 36,
-      "area": 1080
     },
     {
       "owner": "FlukeyFaun84",
@@ -240293,5 +240319,5 @@
       "area": 1482
     }
   ],
-  "time": "2026-12-26 11:59 UTC"
+  "time": "2026-12-26 17:16 UTC"
 }

@@ -1,4 +1,25 @@
 
+## 2026-12-26 17:16 UTC
+Total claims: 18486 | Removed: 2 | Added: 5 | Skipped (reclaimed): 1
+
+### Removed
+**Gixer1** — 1 claim(s), 768 blocks total
+  - (-23010,12647) → (-22914,12655) center (-22962,12651) size 96×8
+**Benettkeee** — 1 claim(s), 1,080 blocks total
+  - (21477,2060) → (21507,2096) center (21492,2078) size 30×36
+
+### Added
+**BobBertsonHEHEHE** — 1 claim(s), 234 blocks total
+  - (20581,-7818) → (20599,-7805) center (20590,-7812) size 18×13
+**Shad_OnTheWay** — 1 claim(s), 396 blocks total
+  - (15863,9102) → (15881,9124) center (15872,9113) size 18×22
+**EnderErnests** — 1 claim(s), 1,089 blocks total
+  - (4701,-12711) → (4734,-12678) center (4717,-12695) size 33×33
+**PFloats** — 1 claim(s), 6,873 blocks total
+  - (747,-12356) → (826,-12269) center (786,-12313) size 79×87
+**jackistaken** — 1 claim(s), 7,025,473 blocks total
+  - (16346,-26885) → (20077,-25002) center (18211,-25944) size 3731×1883
+
 ## 2026-12-26 11:59 UTC
 Total claims: 18484 | Removed: 0 | Added: 0 | Skipped (reclaimed): 1277
 
