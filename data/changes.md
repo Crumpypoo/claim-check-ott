@@ -1,4 +1,24 @@
 
+## 2026-12-26 21:07 UTC
+Total claims: 18490 | Removed: 1 | Added: 6 | Skipped (reclaimed): 1
+
+### Removed
+**_Cactified_** — 1 claim(s), 105 blocks total
+  - (-939,22201) → (-932,22216) center (-936,22208) size 7×15
+
+### Added
+**Ultraluck_AndDad** — 2 claim(s), 1,080 blocks total
+  - (-8487,-17590) → (-8461,-17557) center (-8474,-17574) size 26×33
+  - (-8494,-17601) → (-8488,-17564) center (-8491,-17583) size 6×37
+**Margwa** — 1 claim(s), 132 blocks total
+  - (-2073,6275) → (-2061,6286) center (-2067,6280) size 12×11
+**flamingturtlewis** — 1 claim(s), 924 blocks total
+  - (20716,18589) → (20730,18655) center (20723,18622) size 14×66
+**PFloats** — 1 claim(s), 8,272 blocks total
+  - (738,-12356) → (826,-12262) center (782,-12309) size 88×94
+**EragonOKAMI** — 1 claim(s), 1,620 blocks total
+  - (17549,19866) → (17579,19920) center (17564,19893) size 30×54
+
 ## 2026-12-26 17:16 UTC
 Total claims: 18486 | Removed: 2 | Added: 5 | Skipped (reclaimed): 1
 

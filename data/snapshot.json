@@ -42485,6 +42485,45 @@
       "area": 572
     },
     {
+      "owner": "Margwa",
+      "trusted": "",
+      "x1": -2073,
+      "z1": 6275,
+      "x2": -2061,
+      "z2": 6286,
+      "cx": -2067,
+      "cz": 6280,
+      "width": 12,
+      "height": 11,
+      "area": 132
+    },
+    {
+      "owner": "Ultraluck_AndDad",
+      "trusted": "",
+      "x1": -8487,
+      "z1": -17590,
+      "x2": -8461,
+      "z2": -17557,
+      "cx": -8474,
+      "cz": -17574,
+      "width": 26,
+      "height": 33,
+      "area": 858
+    },
+    {
+      "owner": "flamingturtlewis",
+      "trusted": "",
+      "x1": 20716,
+      "z1": 18589,
+      "x2": 20730,
+      "z2": 18655,
+      "cx": 20723,
+      "cz": 18622,
+      "width": 14,
+      "height": 66,
+      "area": 924
+    },
+    {
       "owner": "_Kaisarion",
       "trusted": "",
       "x1": -2453,
@@ -42825,15 +42864,15 @@
     {
       "owner": "PFloats",
       "trusted": "",
-      "x1": 747,
+      "x1": 738,
       "z1": -12356,
       "x2": 826,
-      "z2": -12269,
-      "cx": 786,
-      "cz": -12313,
-      "width": 79,
-      "height": 87,
-      "area": 6873
+      "z2": -12262,
+      "cx": 782,
+      "cz": -12309,
+      "width": 88,
+      "height": 94,
+      "area": 8272
     },
     {
       "owner": "SoSweets2018",
@@ -42847,6 +42886,32 @@
       "width": 251,
       "height": 177,
       "area": 44427
+    },
+    {
+      "owner": "EragonOKAMI",
+      "trusted": "",
+      "x1": 17549,
+      "z1": 19866,
+      "x2": 17579,
+      "z2": 19920,
+      "cx": 17564,
+      "cz": 19893,
+      "width": 30,
+      "height": 54,
+      "area": 1620
+    },
+    {
+      "owner": "Ultraluck_AndDad",
+      "trusted": "",
+      "x1": -8494,
+      "z1": -17601,
+      "x2": -8488,
+      "z2": -17564,
+      "cx": -8491,
+      "cz": -17583,
+      "width": 6,
+      "height": 37,
+      "area": 222
     },
     {
       "owner": "_Dj_CHEET4H",
@@ -148357,19 +148422,6 @@
       "area": 442
     },
     {
-      "owner": "_Cactified_",
-      "trusted": "",
-      "x1": -939,
-      "z1": 22201,
-      "x2": -932,
-      "z2": 22216,
-      "cx": -936,
-      "cz": 22208,
-      "width": 7,
-      "height": 15,
-      "area": 105
-    },
-    {
       "owner": "BlAcK_vIpEs",
       "trusted": "",
       "x1": -3309,
@@ -240319,5 +240371,5 @@
       "area": 1482
     }
   ],
-  "time": "2026-12-26 17:16 UTC"
+  "time": "2026-12-26 21:07 UTC"
 }
