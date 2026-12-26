@@ -1,4 +1,24 @@
 
+## 2026-12-26 03:29 UTC
+Total claims: 18488 | Removed: 1 | Added: 6 | Skipped (reclaimed): 2
+
+### Removed
+**deathboy1001** — 1 claim(s), 1,400 blocks total
+  - (-22003,-2624) → (-21978,-2568) center (-21991,-2596) size 25×56
+
+### Added
+**_Ayuma15** — 2 claim(s), 286 blocks total
+  - (20413,21381) → (20421,21395) center (20417,21388) size 8×14
+  - (20397,21363) → (20426,21369) center (20411,21366) size 29×6
+**C45S** — 1 claim(s), 176 blocks total
+  - (-19369,9804) → (-19358,9820) center (-19364,9812) size 11×16
+**NaiNR** — 1 claim(s), 1,100 blocks total
+  - (-12643,-20312) → (-12618,-20268) center (-12631,-20290) size 25×44
+**OldManSisyphus** — 1 claim(s), 272 blocks total
+  - (20949,18648) → (20965,18665) center (20957,18656) size 16×17
+**Shu_Mi0** — 1 claim(s), 53,460 blocks total
+  - (14907,-21805) → (15204,-21625) center (15055,-21715) size 297×180
+
 ## 2026-12-25 22:13 UTC
 Total claims: 18485 | Removed: 10 | Added: 8 | Skipped (reclaimed): 2
 
