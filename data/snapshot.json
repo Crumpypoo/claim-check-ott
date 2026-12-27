@@ -29579,14 +29579,14 @@
       "owner": "Powah_",
       "trusted": "",
       "x1": 12755,
-      "z1": -22265,
+      "z1": -22281,
       "x2": 12896,
       "z2": -22115,
       "cx": 12825,
-      "cz": -22190,
+      "cz": -22198,
       "width": 141,
-      "height": 150,
-      "area": 21150
+      "height": 166,
+      "area": 23406
     },
     {
       "owner": "Kandykong0854",
@@ -42498,6 +42498,19 @@
       "area": 132
     },
     {
+      "owner": "rbxisgone",
+      "trusted": "",
+      "x1": -698,
+      "z1": 5399,
+      "x2": -679,
+      "z2": 5411,
+      "cx": -689,
+      "cz": 5405,
+      "width": 19,
+      "height": 12,
+      "area": 228
+    },
+    {
       "owner": "Ultraluck_AndDad",
       "trusted": "",
       "x1": -8487,
@@ -42522,6 +42535,19 @@
       "width": 14,
       "height": 66,
       "area": 924
+    },
+    {
+      "owner": "EragonOKAMI",
+      "trusted": "",
+      "x1": 17530,
+      "z1": 19863,
+      "x2": 17602,
+      "z2": 19925,
+      "cx": 17566,
+      "cz": 19894,
+      "width": 72,
+      "height": 62,
+      "area": 4464
     },
     {
       "owner": "_Kaisarion",
@@ -42693,6 +42719,45 @@
       "area": 1089
     },
     {
+      "owner": "vixlecoco",
+      "trusted": "",
+      "x1": -12088,
+      "z1": 11652,
+      "x2": -12037,
+      "z2": 11702,
+      "cx": -12063,
+      "cz": 11677,
+      "width": 51,
+      "height": 50,
+      "area": 2550
+    },
+    {
+      "owner": "_OMNIPORTS",
+      "trusted": "",
+      "x1": 11067,
+      "z1": -11724,
+      "x2": 11078,
+      "z2": -11713,
+      "cx": 11072,
+      "cz": -11719,
+      "width": 11,
+      "height": 11,
+      "area": 121
+    },
+    {
+      "owner": "_OMNIPORTS",
+      "trusted": "",
+      "x1": 11065,
+      "z1": -11712,
+      "x2": 11076,
+      "z2": -11701,
+      "cx": 11070,
+      "cz": -11707,
+      "width": 11,
+      "height": 11,
+      "area": 121
+    },
+    {
       "owner": "_TBC_",
       "trusted": "",
       "x1": 17257,
@@ -42704,6 +42769,19 @@
       "width": 16,
       "height": 10,
       "area": 160
+    },
+    {
+      "owner": "DK_ProHard",
+      "trusted": "",
+      "x1": -15943,
+      "z1": -22037,
+      "x2": -15932,
+      "z2": -22022,
+      "cx": -15938,
+      "cz": -22030,
+      "width": 11,
+      "height": 15,
+      "area": 165
     },
     {
       "owner": "_TBC_",
@@ -42886,19 +42964,6 @@
       "width": 251,
       "height": 177,
       "area": 44427
-    },
-    {
-      "owner": "EragonOKAMI",
-      "trusted": "",
-      "x1": 17549,
-      "z1": 19866,
-      "x2": 17579,
-      "z2": 19920,
-      "cx": 17564,
-      "cz": 19893,
-      "width": 30,
-      "height": 54,
-      "area": 1620
     },
     {
       "owner": "Ultraluck_AndDad",
@@ -76779,7 +76844,7 @@
       "area": 63832
     },
     {
-      "owner": "Iveyy_",
+      "owner": "aevlie",
       "trusted": "",
       "x1": 22831,
       "z1": -7637,
@@ -143246,19 +143311,6 @@
       "width": 100,
       "height": 105,
       "area": 10500
-    },
-    {
-      "owner": "Sn3akey0fih",
-      "trusted": "",
-      "x1": 14795,
-      "z1": 22295,
-      "x2": 14812,
-      "z2": 22315,
-      "cx": 14803,
-      "cz": 22305,
-      "width": 17,
-      "height": 20,
-      "area": 340
     },
     {
       "owner": "DangerPaws",
@@ -240371,5 +240423,5 @@
       "area": 1482
     }
   ],
-  "time": "2026-12-26 21:07 UTC"
+  "time": "2026-12-27 02:57 UTC"
 }

@@ -1,4 +1,28 @@
 
+## 2026-12-27 02:57 UTC
+Total claims: 18494 | Removed: 1 | Added: 8 | Skipped (reclaimed): 3
+
+### Removed
+**Sn3akey0fih** — 1 claim(s), 340 blocks total
+  - (14795,22295) → (14812,22315) center (14803,22305) size 17×20
+
+### Added
+**_OMNIPORTS** — 2 claim(s), 242 blocks total
+  - (11067,-11724) → (11078,-11713) center (11072,-11719) size 11×11
+  - (11065,-11712) → (11076,-11701) center (11070,-11707) size 11×11
+**Powah_** — 1 claim(s), 23,406 blocks total
+  - (12755,-22281) → (12896,-22115) center (12825,-22198) size 141×166
+**rbxisgone** — 1 claim(s), 228 blocks total
+  - (-698,5399) → (-679,5411) center (-689,5405) size 19×12
+**EragonOKAMI** — 1 claim(s), 4,464 blocks total
+  - (17530,19863) → (17602,19925) center (17566,19894) size 72×62
+**vixlecoco** — 1 claim(s), 2,550 blocks total
+  - (-12088,11652) → (-12037,11702) center (-12063,11677) size 51×50
+**DK_ProHard** — 1 claim(s), 165 blocks total
+  - (-15943,-22037) → (-15932,-22022) center (-15938,-22030) size 11×15
+**aevlie** — 1 claim(s), 3,481 blocks total
+  - (22831,-7637) → (22890,-7578) center (22860,-7608) size 59×59
+
 ## 2026-12-26 21:07 UTC
 Total claims: 18490 | Removed: 1 | Added: 6 | Skipped (reclaimed): 1
 
