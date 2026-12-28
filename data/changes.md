@@ -1,4 +1,42 @@
 
+## 2026-12-28 14:54 UTC
+Total claims: 18485 | Removed: 8 | Added: 9 | Skipped (reclaimed): 3
+
+### Removed
+**_DanyaL4165** — 2 claim(s), 449 blocks total
+  - (15684,-21077) → (15705,-21064) center (15694,-21071) size 21×13
+  - (15755,-21091) → (15763,-21069) center (15759,-21080) size 8×22
+**19batman** — 1 claim(s), 484 blocks total
+  - (-14958,-22624) → (-14936,-22602) center (-14947,-22613) size 22×22
+**Mochi_Yua** — 1 claim(s), 208 blocks total
+  - (-22607,14207) → (-22594,14223) center (-22601,14215) size 13×16
+**_Whattermelon** — 1 claim(s), 255 blocks total
+  - (-9579,-20839) → (-9564,-20822) center (-9572,-20831) size 15×17
+**RVskeletton** — 1 claim(s), 110 blocks total
+  - (-3666,22754) → (-3656,22765) center (-3661,22759) size 10×11
+**Bappo2602** — 1 claim(s), 225 blocks total
+  - (-22981,-14701) → (-22966,-14686) center (-22974,-14694) size 15×15
+**JJpro125** — 1 claim(s), 273 blocks total
+  - (8001,-22227) → (8014,-22206) center (8007,-22217) size 13×21
+
+### Added
+**Jslayer1017** — 2 claim(s), 242 blocks total
+  - (-18243,9967) → (-18232,9978) center (-18238,9972) size 11×11
+  - (-18243,9978) → (-18232,9989) center (-18238,9983) size 11×11
+**zitsahoy1** — 2 claim(s), 26,998 blocks total
+  - (21232,-14905) → (21369,-14755) center (21300,-14830) size 137×150
+  - (21180,-14905) → (21232,-14781) center (21206,-14843) size 52×124
+**AussieDigga** — 1 claim(s), 121 blocks total
+  - (-2506,-9397) → (-2495,-9386) center (-2501,-9392) size 11×11
+**WishyWashy_** — 1 claim(s), 130 blocks total
+  - (-16095,16600) → (-16082,16610) center (-16089,16605) size 13×10
+**v0idstrik3r** — 1 claim(s), 576 blocks total
+  - (11708,-8134) → (11740,-8116) center (11724,-8125) size 32×18
+**crispypringles13** — 1 claim(s), 190 blocks total
+  - (-1031,1703) → (-1012,1713) center (-1022,1708) size 19×10
+**LeeFlx** — 1 claim(s), 180 blocks total
+  - (-7725,-3465) → (-7710,-3453) center (-7718,-3459) size 15×12
+
 ## 2026-12-28 03:30 UTC
 Total claims: 18487 | Removed: 8 | Added: 22 | Skipped (reclaimed): 14
 
