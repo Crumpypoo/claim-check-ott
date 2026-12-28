@@ -1,4 +1,55 @@
 
+## 2026-12-28 03:30 UTC
+Total claims: 18487 | Removed: 8 | Added: 22 | Skipped (reclaimed): 14
+
+### Removed
+**l_wynnie_l** — 4 claim(s), 2,872 blocks total
+  - (22661,-403) → (22696,-360) center (22678,-382) size 35×43
+  - (22661,-436) → (22672,-403) center (22666,-420) size 11×33
+  - (22638,-436) → (22661,-408) center (22649,-422) size 23×28
+  - (22637,-408) → (22661,-393) center (22649,-401) size 24×15
+**vixlecoco** — 1 claim(s), 2,754 blocks total
+  - (-12088,11652) → (-12037,11706) center (-12063,11679) size 51×54
+**Katsukis01_** — 1 claim(s), 34,584 blocks total
+  - (-6839,20836) → (-6575,20967) center (-6707,20901) size 264×131
+**RelixTW** — 1 claim(s), 288 blocks total
+  - (-23165,17804) → (-23156,17836) center (-23161,17820) size 9×32
+**Einfachphili89** — 1 claim(s), 112 blocks total
+  - (22586,-3153) → (22593,-3137) center (22589,-3145) size 7×16
+
+### Added
+**TengokuHikari** — 9 claim(s), 1,272,914 blocks total
+  - (-4833,1439) → (-4817,1452) center (-4825,1445) size 16×13
+  - (1904,4799) → (1987,4918) center (1945,4858) size 83×119
+  - (11149,10569) → (11180,10595) center (11164,10582) size 31×26
+  - (10730,11073) → (10812,11179) center (10771,11126) size 82×106
+  - (3061,-2931) → (3161,-2830) center (3111,-2881) size 100×101
+  - (8479,9280) → (9723,10000) center (9101,9640) size 1244×720
+  - (-2743,4595) → (-2649,4622) center (-2696,4608) size 94×27
+  - (-2848,3411) → (-2756,3520) center (-2802,3465) size 92×109
+  - (9367,15344) → (9930,15939) center (9648,15641) size 563×595
+**TheDarkFlame3** — 4 claim(s), 17,023 blocks total
+  - (-4191,-23082) → (-4175,-23059) center (-4183,-23071) size 16×23
+  - (-4242,-23013) → (-4179,-22968) center (-4211,-22991) size 63×45
+  - (-4132,-23059) → (-4023,-22979) center (-4078,-23019) size 109×80
+  - (-22659,18414) → (-22599,18499) center (-22629,18456) size 60×85
+**free_gamse** — 3 claim(s), 952 blocks total
+  - (21507,19439) → (21517,19454) center (21512,19446) size 10×15
+  - (21517,19440) → (21531,19451) center (21524,19445) size 14×11
+  - (21474,19424) → (21501,19448) center (21487,19436) size 27×24
+**Katsukis01_** — 1 claim(s), 35,322 blocks total
+  - (-8058,26374) → (-7855,26548) center (-7957,26461) size 203×174
+**OldManSisyphus** — 1 claim(s), 2,166 blocks total
+  - (21008,18597) → (21046,18654) center (21027,18625) size 38×57
+**xXdarkeliasXx** — 1 claim(s), 391 blocks total
+  - (2125,21768) → (2148,21785) center (2136,21776) size 23×17
+**krol132** — 1 claim(s), 156 blocks total
+  - (-11490,926) → (-11478,939) center (-11484,932) size 12×13
+**_DASH3249770** — 1 claim(s), 483 blocks total
+  - (8276,7104) → (8299,7125) center (8287,7114) size 23×21
+**provenmoss8779** — 1 claim(s), 3,498 blocks total
+  - (21199,18017) → (21265,18070) center (21232,18043) size 66×53
+
 ## 2026-12-27 21:36 UTC
 Total claims: 18487 | Removed: 0 | Added: 0 | Skipped (reclaimed): 11727
 
