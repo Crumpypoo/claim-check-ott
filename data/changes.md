@@ -1,4 +1,38 @@
 
+## 2026-12-30 03:50 UTC
+Total claims: 18508 | Removed: 5 | Added: 11 | Skipped (reclaimed): 3
+
+### Removed
+**CallMeFrancoTv** — 3 claim(s), 1,474 blocks total
+  - (-19263,16539) → (-19236,16573) center (-19250,16556) size 27×34
+  - (-19236,16551) → (-19220,16573) center (-19228,16562) size 16×22
+  - (-19280,16527) → (-19263,16539) center (-19272,16533) size 17×12
+**Senfglasdeckel** — 1 claim(s), 984 blocks total
+  - (1825,-22166) → (1866,-22142) center (1845,-22154) size 41×24
+**sudaarshan04** — 1 claim(s), 121 blocks total
+  - (-17956,-23216) → (-17945,-23205) center (-17951,-23211) size 11×11
+
+### Added
+**potatoEli123** — 2 claim(s), 1,775 blocks total
+  - (-4858,-18518) → (-4844,-18498) center (-4851,-18508) size 14×20
+  - (-4803,-18475) → (-4780,-18410) center (-4792,-18443) size 23×65
+**free_gamse** — 2 claim(s), 423 blocks total
+  - (21524,19452) → (21541,19467) center (21532,19459) size 17×15
+  - (21517,19440) → (21531,19452) center (21524,19446) size 14×12
+**Nyzzzx** — 2 claim(s), 17,374 blocks total
+  - (-6984,24155) → (-6843,24273) center (-6914,24214) size 141×118
+  - (-22278,19768) → (-22255,19800) center (-22267,19784) size 23×32
+**DangerPaws** — 1 claim(s), 22,200 blocks total
+  - (-28877,28229) → (-28727,28377) center (-28802,28303) size 150×148
+**Shakededo** — 1 claim(s), 105 blocks total
+  - (-18257,1585) → (-18250,1600) center (-18254,1592) size 7×15
+**m3tuu** — 1 claim(s), 450 blocks total
+  - (18687,-16570) → (18705,-16545) center (18696,-16558) size 18×25
+**ToiletJuice** — 1 claim(s), 195 blocks total
+  - (19428,-16588) → (19443,-16575) center (19435,-16582) size 15×13
+**_uniCornLove9005** — 1 claim(s), 420 blocks total
+  - (20233,-9553) → (20263,-9539) center (20248,-9546) size 30×14
+
 ## 2026-12-29 22:53 UTC
 Total claims: 18505 | Removed: 4 | Added: 15 | Skipped (reclaimed): 3
 
