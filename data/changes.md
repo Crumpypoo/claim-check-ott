@@ -1,4 +1,26 @@
 
+## 2026-12-31 22:53 UTC
+Total claims: 18529 | Removed: 1 | Added: 8 | Skipped (reclaimed): 1
+
+### Removed
+**_StarShooter7791** — 1 claim(s), 121 blocks total
+  - (20300,21415) → (20311,21426) center (20305,21420) size 11×11
+
+### Added
+**barbizzzz** — 4 claim(s), 9,418 blocks total
+  - (3199,18718) → (3265,18749) center (3232,18733) size 66×31
+  - (3265,18718) → (3311,18749) center (3288,18733) size 46×31
+  - (3199,18661) → (3291,18718) center (3245,18689) size 92×57
+  - (3292,18679) → (3310,18718) center (3301,18698) size 18×39
+**boritong** — 1 claim(s), 884 blocks total
+  - (-17629,-2552) → (-17595,-2526) center (-17612,-2539) size 34×26
+**provenmoss8779** — 1 claim(s), 121 blocks total
+  - (16494,-14995) → (16505,-14984) center (16499,-14990) size 11×11
+**nighthowler319** — 1 claim(s), 1,872 blocks total
+  - (-17161,22867) → (-17125,22919) center (-17143,22893) size 36×52
+**Jayoge** — 1 claim(s), 51,543 blocks total
+  - (-13775,-20038) → (-13568,-19789) center (-13672,-19914) size 207×249
+
 ## 2026-12-31 13:32 UTC
 Total claims: 18523 | Removed: 0 | Added: 0 | Skipped (reclaimed): 3100
 
