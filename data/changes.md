@@ -1,4 +1,31 @@
 
+## 2026-12-31 03:57 UTC
+Total claims: 18517 | Removed: 2 | Added: 8 | Skipped (reclaimed): 5
+
+### Removed
+**freckles2** — 1 claim(s), 728 blocks total
+  - (22380,-7129) → (22406,-7101) center (22393,-7115) size 26×28
+**L_Layer** — 1 claim(s), 160 blocks total
+  - (3736,22014) → (3746,22030) center (3741,22022) size 10×16
+
+### Added
+**Bloopygoooo** — 1 claim(s), 143 blocks total
+  - (-2006,-19159) → (-1995,-19146) center (-2001,-19153) size 11×13
+**D_r_e_a_m_15** — 1 claim(s), 540 blocks total
+  - (18803,1593) → (18830,1613) center (18816,1603) size 27×20
+**somethine_new** — 1 claim(s), 287 blocks total
+  - (-2532,-6326) → (-2525,-6285) center (-2529,-6306) size 7×41
+**Mayoon300ping** — 1 claim(s), 116,070 blocks total
+  - (-14277,-20470) → (-13959,-20105) center (-14118,-20288) size 318×365
+**InputInvalid** — 1 claim(s), 1,517 blocks total
+  - (10411,8479) → (10452,8516) center (10431,8497) size 41×37
+**_Simply_Simon_13** — 1 claim(s), 3,500 blocks total
+  - (12192,21485) → (12242,21555) center (12217,21520) size 50×70
+**Sophax20** — 1 claim(s), 14,200 blocks total
+  - (12511,-23849) → (12611,-23707) center (12561,-23778) size 100×142
+**_flvii6796** — 1 claim(s), 630 blocks total
+  - (21852,17666) → (21894,17681) center (21873,17673) size 42×15
+
 ## 2026-12-30 22:59 UTC
 Total claims: 18516 | Removed: 18 | Added: 17 | Skipped (reclaimed): 5
 
