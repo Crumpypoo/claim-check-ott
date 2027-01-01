@@ -1,4 +1,25 @@
 
+## 2027-01-01 04:11 UTC
+Total claims: 18532 | Removed: 3 | Added: 6 | Skipped (reclaimed): 0
+
+### Removed
+**ST0RMCHAS3R** — 2 claim(s), 1,232 blocks total
+  - (12216,21090) → (12240,21097) center (12228,21093) size 24×7
+  - (12240,21059) → (12268,21097) center (12254,21078) size 28×38
+**Guillear14** — 1 claim(s), 1,326 blocks total
+  - (22216,-3048) → (22250,-3009) center (22233,-3029) size 34×39
+
+### Added
+**_Vex_Afton** — 4 claim(s), 984 blocks total
+  - (1765,-5606) → (1774,-5554) center (1769,-5580) size 9×52
+  - (1778,-5620) → (1797,-5608) center (1787,-5614) size 19×12
+  - (1772,-5544) → (1781,-5529) center (1776,-5537) size 9×15
+  - (1765,-5554) → (1782,-5545) center (1773,-5550) size 17×9
+**sniperbai** — 1 claim(s), 368 blocks total
+  - (-14532,-11184) → (-14516,-11161) center (-14524,-11173) size 16×23
+**SNAKE_EYES_22** — 1 claim(s), 3,604 blocks total
+  - (-8444,-21054) → (-8391,-20986) center (-8418,-21020) size 53×68
+
 ## 2026-12-31 22:53 UTC
 Total claims: 18529 | Removed: 1 | Added: 8 | Skipped (reclaimed): 1
 
