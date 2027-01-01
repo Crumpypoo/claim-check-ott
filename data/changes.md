@@ -1,4 +1,30 @@
 
+## 2027-01-01 13:59 UTC
+Total claims: 18528 | Removed: 7 | Added: 4 | Skipped (reclaimed): 1
+
+### Removed
+**JavierAduriz** — 4 claim(s), 1,177 blocks total
+  - (18368,1025) → (18377,1040) center (18372,1032) size 9×15
+  - (18373,1154) → (18385,1174) center (18379,1164) size 12×20
+  - (18378,1174) → (18409,1196) center (18393,1185) size 31×22
+  - (18334,1031) → (18346,1041) center (18340,1036) size 12×10
+**Theshadowcpvp** — 1 claim(s), 1,170 blocks total
+  - (-23250,19300) → (-23211,19330) center (-23231,19315) size 39×30
+**Armored_Goose** — 1 claim(s), 1,292 blocks total
+  - (8332,-23017) → (8366,-22979) center (8349,-22998) size 34×38
+**iixneonxii** — 1 claim(s), 304 blocks total
+  - (-23224,-19473) → (-23208,-19454) center (-23216,-19464) size 16×19
+
+### Added
+**aliceshrimp** — 1 claim(s), 130 blocks total
+  - (-18926,-11856) → (-18913,-11846) center (-18920,-11851) size 13×10
+**Jazmine** — 1 claim(s), 121 blocks total
+  - (11694,-16416) → (11705,-16405) center (11699,-16411) size 11×11
+**BuhariDev** — 1 claim(s), 126 blocks total
+  - (-6043,4924) → (-6034,4938) center (-6039,4931) size 9×14
+**Tha_Nugget22** — 1 claim(s), 176,457 blocks total
+  - (-29044,28590) → (-28595,28983) center (-28820,28786) size 449×393
+
 ## 2027-01-01 04:11 UTC
 Total claims: 18532 | Removed: 3 | Added: 6 | Skipped (reclaimed): 0
 
