@@ -1,4 +1,29 @@
 
+## 2027-01-02 03:46 UTC
+Total claims: 18535 | Removed: 2 | Added: 8 | Skipped (reclaimed): 2
+
+### Removed
+**Rjdaguy09** — 1 claim(s), 2,115 blocks total
+  - (3884,-21010) → (3931,-20965) center (3907,-20988) size 47×45
+**chupakatee** — 1 claim(s), 300 blocks total
+  - (21791,-11422) → (21811,-11407) center (21801,-11415) size 20×15
+
+### Added
+**AcyclicAbyss32** — 3 claim(s), 1,754 blocks total
+  - (8599,-24435) → (8624,-24414) center (8611,-24425) size 25×21
+  - (-2573,10704) → (-2547,10733) center (-2560,10718) size 26×29
+  - (13789,-5808) → (13808,-5783) center (13798,-5796) size 19×25
+**Thylawhiskers** — 1 claim(s), 171,496 blocks total
+  - (20757,-9240) → (21199,-8852) center (20978,-9046) size 442×388
+**Miraku1** — 1 claim(s), 1,612 blocks total
+  - (19852,24401) → (19904,24432) center (19878,24416) size 52×31
+**Itz_Sana** — 1 claim(s), 210 blocks total
+  - (9231,-1110) → (9246,-1096) center (9238,-1103) size 15×14
+**Bloopygoooo** — 1 claim(s), 435 blocks total
+  - (-2007,-19077) → (-1978,-19062) center (-1993,-19070) size 29×15
+**Bektoralkoma** — 1 claim(s), 100 blocks total
+  - (-1862,-20988) → (-1852,-20978) center (-1857,-20983) size 10×10
+
 ## 2027-01-01 22:56 UTC
 Total claims: 18531 | Removed: 3 | Added: 13 | Skipped (reclaimed): 7
 
