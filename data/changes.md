@@ -1,4 +1,46 @@
 
+## 2027-01-02 12:41 UTC
+Total claims: 18527 | Removed: 15 | Added: 7 | Skipped (reclaimed): 0
+
+### Removed
+**Vholley** — 7 claim(s), 886 blocks total
+  - (-16626,-5133) → (-16616,-5117) center (-16621,-5125) size 10×16
+  - (-16669,-5134) → (-16658,-5123) center (-16664,-5129) size 11×11
+  - (-16668,-5145) → (-16657,-5134) center (-16663,-5140) size 11×11
+  - (-16693,-5150) → (-16682,-5139) center (-16688,-5145) size 11×11
+  - (-16693,-5139) → (-16682,-5128) center (-16688,-5134) size 11×11
+  - (-16680,-5134) → (-16669,-5123) center (-16675,-5129) size 11×11
+  - (-16679,-5145) → (-16668,-5134) center (-16674,-5140) size 11×11
+**_XJDHDK** — 3 claim(s), 1,246 blocks total
+  - (22756,-6387) → (22785,-6377) center (22770,-6382) size 29×10
+  - (22711,-6378) → (22739,-6357) center (22725,-6368) size 28×21
+  - (22761,-6364) → (22784,-6348) center (22772,-6356) size 23×16
+**ADuck_OnQuack_X** — 1 claim(s), 1,850 blocks total
+  - (14976,-21916) → (15013,-21866) center (14994,-21891) size 37×50
+**_BananaMan899743** — 1 claim(s), 754 blocks total
+  - (21190,15294) → (21216,15323) center (21203,15308) size 26×29
+**Sharknose1950** — 1 claim(s), 224 blocks total
+  - (1318,4141) → (1346,4149) center (1332,4145) size 28×8
+**Flexi_1234** — 1 claim(s), 135 blocks total
+  - (19052,22284) → (19061,22299) center (19056,22291) size 9×15
+**Jtaylor21** — 1 claim(s), 4,524 blocks total
+  - (-20776,17841) → (-20718,17919) center (-20747,17880) size 58×78
+
+### Added
+**SubInHell** — 2 claim(s), 1,148 blocks total
+  - (-6293,19023) → (-6271,19067) center (-6282,19045) size 22×44
+  - (-6308,19055) → (-6293,19067) center (-6301,19061) size 15×12
+**Bravomwf_** — 1 claim(s), 624 blocks total
+  - (21278,-8829) → (21302,-8803) center (21290,-8816) size 24×26
+**ddani_nvil** — 1 claim(s), 810 blocks total
+  - (13472,-11106) → (13499,-11076) center (13485,-11091) size 27×30
+**HaySatan** — 1 claim(s), 418 blocks total
+  - (-10227,-1980) → (-10208,-1958) center (-10218,-1969) size 19×22
+**Beebo_the_Bee** — 1 claim(s), 1,443 blocks total
+  - (9342,-2860) → (9379,-2821) center (9360,-2841) size 37×39
+**ItzHershey** — 1 claim(s), 1,428 blocks total
+  - (-23030,19213) → (-22979,19241) center (-23005,19227) size 51×28
+
 ## 2027-01-02 03:46 UTC
 Total claims: 18535 | Removed: 2 | Added: 8 | Skipped (reclaimed): 2
 
